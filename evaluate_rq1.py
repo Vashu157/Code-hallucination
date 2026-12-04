@@ -279,7 +279,17 @@ class RQ1Evaluator:
         }
 
         for rec in dataset_records:
-            if not rec.is_hallucinated:
+            # Determine pass/fail ground truth separately from held_out_tests metadata
+            is_hallu = rec.is_hallucinated
+            if "held_out_tests" in rec.metadata:
+                base_stat = rec.metadata.get("base_status")
+                plus_stat = rec.metadata.get("plus_status")
+                if rec.metadata.get("base_only"):
+                    is_hallu = (base_stat != "pass")
+                else:
+                    is_hallu = not (base_stat == "pass" and (plus_stat is None or plus_stat == "pass"))
+
+            if not is_hallu:
                 continue
             if rec.ground_truth_labels:
                 for gt in rec.ground_truth_labels:
@@ -294,23 +304,42 @@ class RQ1Evaluator:
                     category_gt_map["LDH"].append((rec.task_id, {"type_code": "LDH", "location": "unknown"}, rec))
                 elif rec.dataset == "HalluCode":
                     category_gt_map["DCH"].append((rec.task_id, {"type_code": "DCH", "location": "unknown"}, rec))
+                elif rec.dataset.startswith("EvalPlus"):
+                    base_stat = rec.metadata.get("base_status")
+                    tcode = "LFH" if base_stat != "pass" else "LDH"
+                    category_gt_map[tcode].append((rec.task_id, {"type_code": tcode, "location": "unknown"}, rec))
 
         # Cache detections per detector and task_id
         det_cache: Dict[str, Dict[Any, List[Dict[str, Any]]]] = {d.name: {} for d in self.detectors}
 
         for d in self.detectors:
             for rec in dataset_records:
-                if not rec.is_hallucinated:
+                is_hallu = rec.is_hallucinated
+                if "held_out_tests" in rec.metadata:
+                    base_stat = rec.metadata.get("base_status")
+                    plus_stat = rec.metadata.get("plus_status")
+                    if rec.metadata.get("base_only"):
+                        is_hallu = (base_stat != "pass")
+                    else:
+                        is_hallu = not (base_stat == "pass" and (plus_stat is None or plus_stat == "pass"))
+
+                if not is_hallu:
                     continue
 
-                if self.use_oracle_tests and rec.tests:
-                    def _oracle_gen(r, c, f, cnt, _tests=rec.tests):
+                # Visible-only tests fed to detector (empty in Condition A, prompt doctests in Condition B)
+                active_tests = rec.tests if rec.tests else None
+
+                # Dynamic test generation for detectors (Algorithm 3)
+                if self.use_oracle_tests:
+                    held_out = rec.metadata.get("held_out_tests", {})
+                    oracle_suite = held_out.get("tests", []) or rec.tests
+                    def _oracle_gen(r, c, f, cnt, _tests=oracle_suite):
+                        if not _tests:
+                            return []
                         return _tests[:cnt] if len(_tests) >= cnt else _tests * (cnt // len(_tests) + 1)
                     rec_gen = _oracle_gen
-                    active_tests = rec.tests
                 else:
                     rec_gen = self.test_gen_fn
-                    active_tests = None
 
                 try:
                     out = d.detect(prompt=rec.prompt, code=rec.code, tests=active_tests, test_gen_fn=rec_gen)

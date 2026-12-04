@@ -47,6 +47,61 @@ class DatasetRecord:
             "metadata": self.metadata,
         }
 
+    def set_test_condition(self, condition: str = "zero") -> "DatasetRecord":
+        """
+        Toggles between Condition A (zero visible tests) and Condition B (visible prompt tests)
+        at the record level without re-downloading or re-evaluating.
+
+        Args:
+            condition: "zero" (Condition A, tests=[]) or "visible" (Condition B, prompt doctests only).
+        """
+        cond_norm = str(condition).strip().lower()
+        if cond_norm in ("zero", "none", "condition_a", "condition a", "0"):
+            self.tests = []
+            self.metadata["test_condition"] = "zero"
+        elif cond_norm in ("visible", "prompt", "prompt_examples", "condition_b", "condition b", "3"):
+            self.tests = list(self.metadata.get("visible_tests", []))
+            self.metadata["test_condition"] = "visible"
+        elif cond_norm in ("held_out", "oracle"):
+            # Strictly for oracle validation checks
+            self.tests = list(self.metadata.get("held_out_tests", {}).get("tests", []))
+            self.metadata["test_condition"] = "held_out"
+        else:
+            raise ValueError(f"Unknown test condition '{condition}'. Use 'zero' or 'visible'.")
+        return self
+
+    def set_base_only(self, base_only: bool = False) -> "DatasetRecord":
+        """
+        Toggles ground truth between base-only evaluation and base+plus evaluation.
+
+        Args:
+            base_only: If True, uses base test pass/fail; if False, uses base+plus pass/fail.
+        """
+        base_stat = self.metadata.get("base_status")
+        plus_stat = self.metadata.get("plus_status")
+        if base_stat is not None:
+            if base_only:
+                self.is_hallucinated = (base_stat != "pass")
+            else:
+                self.is_hallucinated = not (base_stat == "pass" and (plus_stat is None or plus_stat == "pass"))
+
+            # Update ground truth labels accordingly
+            if not self.is_hallucinated:
+                self.ground_truth_labels = []
+            else:
+                if base_stat != "pass":
+                    self.ground_truth_labels = [{
+                        "type_code": "LFH",
+                        "error_type": "Logical Failure Hallucination (fails base tests)"
+                    }]
+                else:
+                    self.ground_truth_labels = [{
+                        "type_code": "LDH",
+                        "error_type": "Logical Deviation Hallucination (passes base, fails plus tests)"
+                    }]
+        self.metadata["base_only"] = base_only
+        return self
+
 
 # =====================================================================
 # 1. MBPP Loader (Clean-Code Pool + Optional Synthetic Mutation Target)
@@ -316,6 +371,8 @@ def load_evalplus(
     n: Optional[int] = None,
     clean_only: bool = False,
     hallucinated_only: bool = False,
+    test_condition: str = "zero",
+    base_only: bool = False,
     auto_fetch: bool = True
 ) -> List[DatasetRecord]:
     """
@@ -329,6 +386,8 @@ def load_evalplus(
         n: Maximum number of records to return.
         clean_only: Return only non-hallucinated (passed all tests) records.
         hallucinated_only: Return only hallucinated (failed tests) records.
+        test_condition: "zero" (Condition A: 0 visible tests) or "visible" (Condition B: prompt doctests).
+        base_only: If True, uses base-only pass/fail ground truth; if False, uses base+plus ground truth.
         auto_fetch: If True and records JSON does not exist, downloads and evaluates via evalplus_fetcher.
 
     Returns:
@@ -350,13 +409,90 @@ def load_evalplus(
             model=model,
             limit=n,
             save_path=records_file,
+            test_condition=test_condition,
+            base_only=base_only,
             verbose=False
         )
+
+    # Apply test condition and base_only toggle dynamically at record level
+    for r in records:
+        r.set_test_condition(test_condition)
+        r.set_base_only(base_only)
 
     if clean_only:
         records = [r for r in records if not r.is_hallucinated]
     elif hallucinated_only:
         records = [r for r in records if r.is_hallucinated]
+
+    if n is not None:
+        records = records[:max(0, n)]
+
+    return records
+
+
+# =====================================================================
+# 4. Gold-Standard Human-Audited Benchmark Loader (150 Real LLM Tasks)
+# =====================================================================
+
+def load_gold_standard_audit(
+    n: Optional[int] = None,
+    clean_only: bool = False,
+    hallucinated_only: bool = False,
+    test_condition: str = "zero",
+    category: Optional[str] = None
+) -> List[DatasetRecord]:
+    """
+    Loads the 150 gold-standard real-LLM benchmark records with verified human ground truth labels
+    (data/gold_standard_audit_150.json).
+
+    Args:
+        n: Maximum number of records to return.
+        clean_only: Return only non-hallucinated (clean) records.
+        hallucinated_only: Return only hallucinated records.
+        test_condition: "zero" (Condition A, tests=[]) or "visible" (Condition B, prompt doctests only).
+        category: Optional specific category filter (e.g. "DCH", "SAH", "IH", "ESH", "PCH", "LDH", "LFH").
+
+    Returns:
+        List of DatasetRecord instances.
+    """
+    audit_file = os.path.join(DATA_DIR, "gold_standard_audit_150.json")
+    if not os.path.exists(audit_file):
+        xlsx_file = os.path.join(DATA_DIR, "audit_150_samples_human_labeled.xlsx")
+        if os.path.exists(xlsx_file):
+            import subprocess
+            subprocess.run([sys.executable, "export_gold_standard_dataset.py"], check=True)
+        else:
+            raise FileNotFoundError(f"Neither {audit_file} nor {xlsx_file} was found.")
+
+    with open(audit_file, "r", encoding="utf-8") as f:
+        raw_items = json.load(f)
+
+    records: List[DatasetRecord] = []
+    for item in raw_items:
+        rec = DatasetRecord(
+            task_id=item["task_id"],
+            dataset=item["dataset"],
+            prompt=item["prompt"],
+            code=item["code"],
+            clean_code=item.get("clean_code"),
+            tests=item.get("tests", []),
+            ground_truth_labels=item.get("ground_truth_labels", []),
+            is_hallucinated=item.get("is_hallucinated", False),
+            metadata=item.get("metadata", {})
+        )
+        rec.set_test_condition(test_condition)
+
+        if clean_only and rec.is_hallucinated:
+            continue
+        if hallucinated_only and not rec.is_hallucinated:
+            continue
+        if category:
+            cat_norm = category.strip().upper()
+            has_cat = any(lbl.get("type_code", "").upper() == cat_norm for lbl in rec.ground_truth_labels)
+            if not has_cat:
+                continue
+
+        records.append(rec)
 
     if n is not None:
         records = records[:max(0, n)]

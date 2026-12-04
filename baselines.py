@@ -831,18 +831,31 @@ def evaluate_detector(
     per_record: List[Dict[str, Any]] = []
 
     for rec in dataset:
-        y_true.append(rec.is_hallucinated)
+        # Ground-truth pass/fail comparison reads separately from held_out_tests if present
+        is_hallu = rec.is_hallucinated
+        if "held_out_tests" in rec.metadata:
+            base_stat = rec.metadata.get("base_status")
+            plus_stat = rec.metadata.get("plus_status")
+            if rec.metadata.get("base_only"):
+                is_hallu = (base_stat != "pass")
+            else:
+                is_hallu = not (base_stat == "pass" and (plus_stat is None or plus_stat == "pass"))
+        y_true.append(is_hallu)
 
-        # Oracle mode explicitly uses dataset's packaged assertions
-        if use_oracle_tests and rec.tests:
-            def _oracle_gen(r, c, f, cnt, _tests=rec.tests):
+        # Active tests provided to the detector are strictly visible-only (prompt doctests or None)
+        active_tests = rec.tests if rec.tests else None
+
+        if use_oracle_tests:
+            held_out = rec.metadata.get("held_out_tests", {})
+            oracle_tests = held_out.get("tests", []) or rec.tests
+            def _oracle_gen(r, c, f, cnt, _tests=oracle_tests):
+                if not _tests:
+                    return []
                 return _tests[:cnt] if len(_tests) >= cnt else _tests * (cnt // len(_tests) + 1)
             record_test_gen = _oracle_gen
-            active_tests = rec.tests
         else:
             # Autonomous mode: Algorithm 3 generates its own tests
             record_test_gen = test_gen_fn
-            active_tests = None
 
         try:
             res = detector.detect(
