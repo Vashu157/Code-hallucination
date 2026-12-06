@@ -3325,5 +3325,111 @@
    0.3513748802131397,
    0.5718634216098635
   ]
+ },
+ "static_recall_by_type": {
+  "DCH": {
+   "gold": [
+    0,
+    14
+   ],
+   "pool": [
+    2,
+    32
+   ]
+  },
+  "SAH": {
+   "gold": [
+    0,
+    4
+   ],
+   "pool": [
+    1,
+    15
+   ]
+  },
+  "IH": {
+   "gold": [
+    4,
+    14
+   ],
+   "pool": [
+    13,
+    43
+   ]
+  },
+  "ESH": {
+   "gold": [
+    3,
+    4
+   ],
+   "pool": [
+    14,
+    15
+   ]
+  },
+  "PCH": {
+   "gold": [
+    0,
+    6
+   ],
+   "pool": [
+    0,
+    52
+   ]
+  },
+  "CBH": {
+   "gold": [
+    0,
+    0
+   ],
+   "pool": [
+    0,
+    4
+   ]
+  },
+  "LDH": {
+   "gold": [
+    0,
+    20
+   ],
+   "pool": [
+    2,
+    210
+   ]
+  },
+  "LFH": {
+   "gold": [
+    1,
+    19
+   ],
+   "pool": [
+    9,
+    337
+   ]
+  },
+  "Clean": {
+   "gold": [
+    1,
+    69
+   ],
+   "pool": [
+    12,
+    918
+   ]
+  }
+ },
+ "static_ceiling_gold": {
+  "target_items": 42,
+  "hallucinated": 81,
+  "recall_ceiling": 0.5185185185185185,
+  "f1_ceiling": 0.6829268292682926,
+  "target_recall": 0.16666666666666666
+ },
+ "static_ceiling_pool": {
+  "target_items": 161,
+  "hallucinated": 708,
+  "recall_ceiling": 0.2274011299435028,
+  "f1_ceiling": 0.37054085155350974,
+  "target_recall": 0.18633540372670807
  }
 }

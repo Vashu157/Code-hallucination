@@ -117,6 +117,8 @@ def main():
     ap.add_argument("--gold-only", action="store_true", help="only the three detectors on the 150 gold items")
     ap.add_argument("--heldout", action="store_true",
                     help="the three gold steps, then Algorithm 3 on the frozen random 400 non-gold items")
+    ap.add_argument("--steps", default="",
+                    help="explicit plan, overriding the others, e.g. 'dyn_llm:heldout400,dyn_llm:gold'")
     args = ap.parse_args()
 
     # llm_client reads these at import time
@@ -136,6 +138,8 @@ def main():
         steps = steps[:3]
     if args.heldout:
         steps.append(("dyn_llm", "heldout400"))
+    if args.steps:
+        steps = [tuple(s.split(":")) for s in args.steps.split(",") if s.strip()]
     if args.status:
         show_status(steps, args.rpd)
         return

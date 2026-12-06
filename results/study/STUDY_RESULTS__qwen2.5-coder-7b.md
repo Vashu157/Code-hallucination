@@ -250,3 +250,23 @@ Paired bootstrap (2,000 resamples of the 150 items) of the macro-F1 difference:
 
 Pool type distribution (v2 labeller): Clean 918, LFH 337, LDH 210, PCH 52, IH 43, DCH 32, ESH 15, SAH 15, CBH 4
 
+### T7b. Static-only recall by true hallucination type, and the static ceiling
+
+Rows are the TRUE type (gold: human labels; pool: v2 labeller). The static stage is designed for the first six types; LDH/LFH (wrong-but-runnable logic) are invisible to any static rule.
+
+| True type | gold: flagged / items | pool: flagged / items |
+|---|---:|---:|
+| DCH | 0 / 14 | 2 / 32 |
+| SAH | 0 / 4 | 1 / 15 |
+| IH | 4 / 14 | 13 / 43 |
+| ESH | 3 / 4 | 14 / 15 |
+| PCH | 0 / 6 | 0 / 52 |
+| CBH | 0 / 0 | 0 / 4 |
+| LDH | 0 / 20 | 2 / 210 |
+| LFH | 1 / 19 | 9 / 337 |
+| Clean | 1 / 69 | 12 / 918 |
+
+**gold:** 42 of 81 hallucinations (52%) are of a static-detectable type, so a perfect static analyser (all of them, no false alarms) would reach recall 0.52 and F1 at most **0.68** (paper, MBPP: 0.48). Ours catches 7 of 42 (17%) of its own target types.
+
+**pool:** 161 of 708 hallucinations (23%) are of a static-detectable type, so a perfect static analyser (all of them, no false alarms) would reach recall 0.23 and F1 at most **0.37** (paper, MBPP: 0.48). Ours catches 30 of 161 (19%) of its own target types.
+

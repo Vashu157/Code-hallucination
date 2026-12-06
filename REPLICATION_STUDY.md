@@ -35,6 +35,9 @@ McNemar test.
    - Static-only reaches F1 0.11 on the pool and 0.18 on the gold set. The paper reports 0.48.
    - Precision is fine (0.77–0.89). Recall is 6–10%, because most hallucinations in real model
      output are wrong-but-runnable logic (LDH/LFH: 547 of 708 in the pool), which no static rule sees.
+   - Even a perfect static analyser could reach at most F1 0.37 on this pool, so the paper's 0.48
+     is out of reach. Ours catches 19% of its own target types: well for missing modules (14/15),
+     almost nothing for input-dependent types (DCH, SAH, PCH). Section 4.3, T7b.
    - Adding static to dynamic (SDHD vs Dynamic-only, visible tests) changes 25 of 1,626 pool
      verdicts, about equally right and wrong (12 vs 13, McNemar p = 1.0).
 4. **Typing hallucinations from runtime evidence improves per-type F1 by +0.36.** This is our
@@ -169,6 +172,40 @@ circularity a three-assert benchmark invites. The LLM-test rows on the gold set 
 it.
 
 ### 4.3 The static stage
+
+**Why Static-only scores 0.11 (pool) / 0.18 (gold) against the paper's 0.48.** Two factors, which
+T7b separates:
+
+| True type | gold: flagged / items | pool: flagged / items |
+|---|---:|---:|
+| ESH (missing module / library) | 3 / 4 | **14 / 15** |
+| IH (undefined / invented name) | 4 / 14 | 13 / 43 |
+| DCH (type mismatch) | 0 / 14 | 2 / 32 |
+| SAH (index / key error) | 0 / 4 | 1 / 15 |
+| PCH (too slow / recursion) | 0 / 6 | 0 / 52 |
+| CBH | 0 / 0 | 0 / 4 |
+| LDH + LFH (wrong but runnable logic) | 1 / 39 | 11 / 547 |
+| Clean (false alarms) | 1 / 69 | 12 / 918 |
+
+1. **The dataset caps any static analyser.** In the pool, only 161 of 708 hallucinations (23%) are
+   of the six static-detectable types; the rest is wrong-but-runnable logic. Even a perfect static
+   analyser, catching all 161 with no false alarms, would reach recall 0.23 and **F1 at most
+   0.37**, below the paper's 0.48. The EvalPlus tasks are short, self-contained functions with
+   almost no external libraries, so the API and dependency hallucinations that static analysis
+   catches best are rare (15 ESH in 1,626 samples). The paper's MBPP F1 of 0.48 cannot be
+   reached on this distribution. This is the dataset effect.
+2. **Our analyser also misses most of its own target types (19% pool, 17% gold).** It works for
+   ESH (14 of 15) and partly for IH (about 30%). It finds almost nothing for DCH, SAH and PCH.
+   Those failures depend on input values (which list length, which argument type, how large an
+   input), which execution exposes and a conservative static rule cannot prove. The gold set
+   over-samples these types: 52% of its hallucinations are static types, so its ceiling is 0.68.
+   On gold, therefore, the low score (0.18) is mainly the analyser's weakness, not the data's. It
+   stays precise throughout: 12 of 918 clean samples flagged.
+
+So both explanations hold. On realistic code-generation data, most of the gap to the paper is
+the distribution of hallucination types. The rest is a static stage that, like any rule-based one,
+cannot see input-dependent failures. The paper does not report static recall per type, so this
+part cannot be compared directly.
 
 - T7: on the pool, static ESH, IH and SAH claims are always on hallucinated code (24/24, 16/16,
   3/3), but they rarely name the right type: 13 of 24 for ESH and 2 of 16 for IH. DCH and CBH

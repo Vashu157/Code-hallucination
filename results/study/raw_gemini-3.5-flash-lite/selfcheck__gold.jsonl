@@ -137,3 +137,14 @@
 {"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false, false, false, false]}, "uid": "deepseek-coder::EvalPlus/Mbpp/388", "secs": 29.92, "llm": "gemini:gemini-3.5-flash-lite"}
 {"flag": false, "types": [], "score": 0.0, "evidence": {"verdicts": [true, true, true, true]}, "uid": "deepseek-coder::EvalPlus/Mbpp/794", "secs": 29.984, "llm": "gemini:gemini-3.5-flash-lite"}
 {"flag": false, "types": [], "score": 0.0, "evidence": {"verdicts": [true, true, true, true]}, "uid": "starcoder::EvalPlus/Mbpp/752", "secs": 30.025, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false]}, "uid": "deepseek-coder::EvalPlus/Mbpp/98", "secs": 29.956, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": false, "types": [], "score": 0.0, "evidence": {"verdicts": [true, true, true, true]}, "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/453", "secs": 29.874, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false, false, false, false]}, "uid": "starcoder::EvalPlus/Mbpp/294", "secs": 30.065, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": false, "types": [], "score": 0.0, "evidence": {"verdicts": [true, true, true, true]}, "uid": "starcoder::EvalPlus/Mbpp/283", "secs": 5.902, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false]}, "uid": "starcoder::EvalPlus/Mbpp/126", "secs": 6.013, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false, false, false, false]}, "uid": "code-llama-7b::EvalPlus/HumanEval/157", "secs": 29.905, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false, false, false, false]}, "uid": "deepseek-coder::EvalPlus/Mbpp/16", "secs": 30.206, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": false, "types": [], "score": 0.0, "evidence": {"verdicts": [true, true, true, true]}, "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/608", "secs": 29.853, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false, false, false, false]}, "uid": "starcoder::EvalPlus/HumanEval/54", "secs": 29.923, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": false, "types": [], "score": 0.0, "evidence": {"verdicts": [true, true, true, true]}, "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/468", "secs": 30.245, "llm": "gemini:gemini-3.5-flash-lite"}
+{"flag": true, "types": [], "score": 1.0, "evidence": {"verdicts": [false]}, "uid": "code-llama-7b::EvalPlus/HumanEval/137", "secs": 5.942, "llm": "gemini:gemini-3.5-flash-lite"}

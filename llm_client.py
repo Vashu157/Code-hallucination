@@ -230,9 +230,17 @@ def _call_once(model: str, prompt: str, temperature: float, candidate_count: int
     client = _get_client()
     if PROVIDER == "groq":
         # Groq: n must be 1, and json_object mode rejects top-level arrays -> parse loosely instead
+        extra = {}
+        if "gpt-oss" in model:
+            # reasoning model: its hidden reasoning counts toward max_tokens, and Groq returns it
+            # separately from the answer (message.reasoning), so only `content` is used below
+            # Groq counts prompt + max_tokens against the 8,000 tokens/minute limit: stay under it
+            budget = int(os.environ.get("GROQ_TPM", "8000")) - len(prompt) // 3 - 300
+            extra = {"max_tokens": max(2048, min(8192, budget)),
+                     "reasoning_effort": os.environ.get("GROQ_REASONING_EFFORT", "medium")}
         resp = client.chat.completions.create(
             model=model, messages=[{"role": "user", "content": prompt}],
-            temperature=temperature, max_tokens=2048)
+            temperature=temperature, **({"max_tokens": 2048} | extra))
         return [resp.choices[0].message.content or ""]
     from google.genai import types
 
@@ -330,6 +338,15 @@ def generate(
                 continue
             if any(k in msg for k in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "500", "rate_limit", "Rate limit")):
                 wait = _retry_after(msg) or delay
+                if PROVIDER == "groq" and "(TPD)" in msg and _retry_after(msg):
+                    # Groq's tokens-per-day limit is a rolling window and says exactly when tokens
+                    # free up: wait that long instead of treating it as a request quota until midnight
+                    BUDGET.refund()
+                    print(f"[llm] Groq tokens/day limit: waiting {wait/60:.1f} min for the rolling window",
+                          file=sys.stderr, flush=True)
+                    time.sleep(wait + 5)
+                    attempt -= 1
+                    continue
                 if "PerDay" in msg or "per day" in msg.lower() or "(TPD)" in msg or "(RPD)" in msg or wait > 600:
                     m = re.search(r"quotaValue['\"]?:\s*['\"]?(\d+)", msg) or re.search(r"[Ll]imit:? (\d+)", msg)
                     BUDGET.exhausted(int(m.group(1)) if m else None)

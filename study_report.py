@@ -285,6 +285,41 @@ def cmd_report(suffix: str = ""):
         dist = Counter(lab2[u] for u in pool if u in lab2)
         md += ["Pool type distribution (v2 labeller): " + ", ".join(f"{k} {v}" for k, v in dist.most_common()), ""]
 
+        # T7b: what the static stage catches, by true type, and the best any static analyser could do here
+        static_types = TYPES[:6]
+        gold_lab = {u: gold[u]["gold_label"] for u in gl}
+        pool_lab = {u: lab2[u] for u in pool if u in lab2}
+
+        def caught(lab, T):
+            us = [u for u, t in lab.items() if t == T and u in raw["static"]]
+            return sum(raw["static"][u]["flag"] for u in us), len(us)
+
+        md += ["### T7b. Static-only recall by true hallucination type, and the static ceiling", "",
+               "Rows are the TRUE type (gold: human labels; pool: v2 labeller). The static stage is designed "
+               "for the first six types; LDH/LFH (wrong-but-runnable logic) are invisible to any static rule.", "",
+               "| True type | gold: flagged / items | pool: flagged / items |", "|---|---:|---:|"]
+        allm["static_recall_by_type"] = {}
+        for T in [*static_types, "LDH", "LFH", "Clean"]:
+            gc, gn = caught(gold_lab, T)
+            pc, pn = caught(pool_lab, T)
+            allm["static_recall_by_type"][T] = {"gold": [gc, gn], "pool": [pc, pn]}
+            md.append(f"| {T} | {gc} / {gn} | {pc} / {pn} |")
+        for name, lab in (("gold", gold_lab), ("pool", pool_lab)):
+            pos = [u for u, t in lab.items() if t != "Clean"]
+            tgt = [u for u in pos if lab[u] in static_types]
+            hit = sum(raw["static"][u]["flag"] for u in tgt if u in raw["static"])
+            ceil_r = len(tgt) / len(pos)
+            ceil_f1 = 2 * ceil_r / (1 + ceil_r)
+            allm[f"static_ceiling_{name}"] = {"target_items": len(tgt), "hallucinated": len(pos),
+                                              "recall_ceiling": ceil_r, "f1_ceiling": ceil_f1,
+                                              "target_recall": hit / len(tgt) if tgt else 0.0}
+            md.append("")
+            md.append(f"**{name}:** {len(tgt)} of {len(pos)} hallucinations ({100*ceil_r:.0f}%) are of a static-detectable "
+                      f"type, so a perfect static analyser (all of them, no false alarms) would reach recall "
+                      f"{ceil_r:.2f} and F1 at most **{ceil_f1:.2f}** (paper, MBPP: 0.48). Ours catches "
+                      f"{hit} of {len(tgt)} ({100*hit/max(len(tgt),1):.0f}%) of its own target types.")
+        md.append("")
+
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"STUDY_RESULTS{suffix}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     json.dump(allm, open(OUT / f"metrics{suffix}.json", "w", encoding="utf-8"), indent=1)
