@@ -1,0 +1,61 @@
+{
+ "EvalPlus-HumanEval": {
+  "samples": 492,
+  "tasks": 164,
+  "models": [
+   "chatgpt",
+   "code-llama-7b",
+   "starcoder"
+  ],
+  "visible_tests_per_task": 2.0792682926829267,
+  "base_tests_per_task": 9.573170731707316,
+  "all_tests_per_task": 757.640243902439,
+  "tokens_per_sample": 46.6260162601626,
+  "chars_per_sample": 584.420731707317,
+  "halluc_rate_original": 0.573170731707317,
+  "halluc_rate_reverified": 0.573170731707317,
+  "halluc_rate_base_only": 0.516260162601626,
+  "flips_spurious_timeout": 0,
+  "plus_only_failures": 28,
+  "v2_types": {
+   "Clean": 210,
+   "LFH": 150,
+   "LDH": 83,
+   "PCH": 22,
+   "IH": 11,
+   "DCH": 7,
+   "ESH": 6,
+   "SAH": 3
+  }
+ },
+ "EvalPlus-MBPP": {
+  "samples": 1134,
+  "tasks": 378,
+  "models": [
+   "deepseek-coder",
+   "gpt-3.5-turbo",
+   "starcoder"
+  ],
+  "visible_tests_per_task": 1,
+  "base_tests_per_task": 3.105820105820106,
+  "all_tests_per_task": 108.505291005291,
+  "tokens_per_sample": 35.37477954144621,
+  "chars_per_sample": 170.352733686067,
+  "halluc_rate_original": 0.4514991181657848,
+  "halluc_rate_reverified": 0.37566137566137564,
+  "halluc_rate_base_only": 0.2777777777777778,
+  "flips_spurious_timeout": 86,
+  "plus_only_failures": 111,
+  "v2_types": {
+   "Clean": 708,
+   "LFH": 187,
+   "LDH": 127,
+   "IH": 32,
+   "PCH": 30,
+   "DCH": 25,
+   "SAH": 12,
+   "ESH": 9,
+   "CBH": 4
+  }
+ }
+}

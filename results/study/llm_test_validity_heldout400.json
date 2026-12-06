@@ -1,0 +1,17 @@
+{
+ "set": "heldout400",
+ "qwen2.5-coder-7b": {
+  "n": 400,
+  "tp": 163,
+  "fp": 162,
+  "fn": 8,
+  "tn": 67,
+  "P": 0.502,
+  "R": 0.953,
+  "F1": 0.657,
+  "fp_all_failures_also_fail_reference": 155,
+  "tests_judged": 4444,
+  "tests_correct": 2848,
+  "test_correct_rate": 0.641
+ }
+}

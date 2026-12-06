@@ -1,0 +1,195 @@
+{
+ "summary": {
+  "model": "ollama:qwen2.5-coder:7b",
+  "samples": 20,
+  "parsed": 18,
+  "with_10_tests": 18,
+  "tests_judged": 214,
+  "tests_correct": 133,
+  "correct_rate": 0.6214953271028038,
+  "flag_matches_gold": 10,
+  "mean_secs_dyn_llm": 103.75,
+  "mean_secs_selfcheck": 58.994596560796104,
+  "selfcheck_parsed": "3/3",
+  "mean_secs_sac3": 48.59392007191976,
+  "sac3_parsed": "3/3",
+  "est_hours_gold_150": 8.8,
+  "llm_stats": {
+   "cache_hits": 3,
+   "live_calls": 75,
+   "failures": 0
+  }
+ },
+ "rows": [
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/728",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 9,
+   "secs": 113.2,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/253",
+   "n_tests": 14,
+   "judged": 14,
+   "correct": 13,
+   "secs": 134.3,
+   "flag": false,
+   "gold_halluc": false
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/590",
+   "error": "JSONDecodeError: Expecting value: line 22 column 21 (char 492)"
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/97",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 12,
+   "secs": 131.7,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "starcoder::EvalPlus/HumanEval/143",
+   "n_tests": 11,
+   "judged": 11,
+   "correct": 0,
+   "secs": 119.0,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/580",
+   "n_tests": 10,
+   "judged": 10,
+   "correct": 7,
+   "secs": 80.4,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/273",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 12,
+   "secs": 115.0,
+   "flag": false,
+   "gold_halluc": false
+  },
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/458",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 6,
+   "secs": 81.5,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "starcoder::EvalPlus/HumanEval/137",
+   "n_tests": 11,
+   "judged": 11,
+   "correct": 8,
+   "secs": 153.0,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "starcoder::EvalPlus/HumanEval/9",
+   "n_tests": 21,
+   "judged": 21,
+   "correct": 20,
+   "secs": 178.7,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/118",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 3,
+   "secs": 95.9,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/119",
+   "n_tests": 11,
+   "judged": 11,
+   "correct": 5,
+   "secs": 81.8,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "deepseek-coder::EvalPlus/Mbpp/782",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 3,
+   "secs": 89.4,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/784",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 2,
+   "secs": 87.6,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/557",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 11,
+   "secs": 80.7,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "starcoder::EvalPlus/Mbpp/769",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 7,
+   "secs": 88.6,
+   "flag": true,
+   "gold_halluc": true
+  },
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/593",
+   "n_tests": 10,
+   "judged": 5,
+   "correct": 0,
+   "secs": 94.7,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/577",
+   "n_tests": 11,
+   "judged": 11,
+   "correct": 10,
+   "secs": 73.9,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "deepseek-coder::EvalPlus/Mbpp/56",
+   "n_tests": 12,
+   "judged": 12,
+   "correct": 5,
+   "secs": 68.1,
+   "flag": true,
+   "gold_halluc": false
+  },
+  {
+   "uid": "deepseek-coder::EvalPlus/Mbpp/590",
+   "error": "JSONDecodeError: Expecting value: line 22 column 21 (char 492)"
+  }
+ ]
+}

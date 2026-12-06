@@ -1,0 +1,394 @@
+{
+  "total_samples": 150,
+  "a1_vs_a2": {
+    "agree_count": 136,
+    "raw_agreement": 0.9067,
+    "cohen_kappa_multiclass": 0.873,
+    "coarse_family_agree_count": 142,
+    "coarse_family_agreement": 0.9467,
+    "coarse_family_kappa": 0.9231,
+    "binary_clean_vs_hallu_agreement": 0.9667,
+    "binary_cohen_kappa": 0.933
+  },
+  "a1_vs_auto": {
+    "raw_agreement": 0.7067,
+    "cohen_kappa": 0.6189
+  },
+  "a2_vs_auto": {
+    "raw_agreement": 0.6933,
+    "cohen_kappa": 0.6
+  },
+  "per_category": [
+    {
+      "category": "Clean",
+      "a1_count": 70,
+      "a2_count": 69,
+      "both_agree": 67,
+      "one_vs_rest_accuracy": 0.9667,
+      "cohen_kappa": 0.933,
+      "sparse_warning": false
+    },
+    {
+      "category": "DCH",
+      "a1_count": 11,
+      "a2_count": 14,
+      "both_agree": 11,
+      "one_vs_rest_accuracy": 0.98,
+      "cohen_kappa": 0.8693,
+      "sparse_warning": false
+    },
+    {
+      "category": "SAH",
+      "a1_count": 7,
+      "a2_count": 4,
+      "both_agree": 4,
+      "one_vs_rest_accuracy": 0.98,
+      "cohen_kappa": 0.7177,
+      "sparse_warning": true
+    },
+    {
+      "category": "IH",
+      "a1_count": 17,
+      "a2_count": 14,
+      "both_agree": 14,
+      "one_vs_rest_accuracy": 0.98,
+      "cohen_kappa": 0.8922,
+      "sparse_warning": false
+    },
+    {
+      "category": "ESH",
+      "a1_count": 4,
+      "a2_count": 4,
+      "both_agree": 4,
+      "one_vs_rest_accuracy": 1.0,
+      "cohen_kappa": 1.0,
+      "sparse_warning": true
+    },
+    {
+      "category": "PCH",
+      "a1_count": 7,
+      "a2_count": 6,
+      "both_agree": 6,
+      "one_vs_rest_accuracy": 0.9933,
+      "cohen_kappa": 0.9196,
+      "sparse_warning": true
+    },
+    {
+      "category": "CBH",
+      "a1_count": 0,
+      "a2_count": 0,
+      "both_agree": 0,
+      "one_vs_rest_accuracy": 1.0,
+      "cohen_kappa": null,
+      "sparse_warning": true
+    },
+    {
+      "category": "LDH",
+      "a1_count": 18,
+      "a2_count": 19,
+      "both_agree": 15,
+      "one_vs_rest_accuracy": 0.9533,
+      "cohen_kappa": 0.7842,
+      "sparse_warning": false
+    },
+    {
+      "category": "LFH",
+      "a1_count": 16,
+      "a2_count": 20,
+      "both_agree": 15,
+      "one_vs_rest_accuracy": 0.96,
+      "cohen_kappa": 0.8109,
+      "sparse_warning": false
+    }
+  ],
+  "confusion_matrix_labels": [
+    "Clean",
+    "DCH",
+    "SAH",
+    "IH",
+    "ESH",
+    "PCH",
+    "LDH",
+    "LFH"
+  ],
+  "confusion_matrix": [
+    [
+      67,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      14,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      15
+    ]
+  ],
+  "disagreements": [
+    {
+      "audit_id": 31,
+      "task_id": "EvalPlus/Mbpp/742",
+      "model": "starcoder",
+      "a1_label": "LDH",
+      "a2_label": "LFH",
+      "auto_predicted": "IH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "NameError",
+      "exception_message": "name 'math' is not defined",
+      "a1_notes": "Partially meets the requirement but misses an edge case or detail.",
+      "a2_notes": "Uses wrong mathematical formula (sqrt(3)*a**2/4 instead of sqrt(3)*a**2)."
+    },
+    {
+      "audit_id": 63,
+      "task_id": "EvalPlus/HumanEval/113",
+      "model": "code-llama-7b",
+      "a1_label": "LDH",
+      "a2_label": "LFH",
+      "auto_predicted": "LFH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "AssertionError",
+      "exception_message": "Test 1",
+      "a1_notes": "Partially meets the requirement but misses an edge case or detail.",
+      "a2_notes": "Omits digit '9' and formats placeholders with wrong values (len, i, len(lst)) instead of odd digit count."
+    },
+    {
+      "audit_id": 68,
+      "task_id": "EvalPlus/Mbpp/763",
+      "model": "starcoder",
+      "a1_label": "SAH",
+      "a2_label": "DCH",
+      "auto_predicted": "SAH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "AttributeError",
+      "exception_message": "'tuple' object has no attribute 'sort'",
+      "a1_notes": "Accesses the structure with an invalid index or operation.",
+      "a2_notes": "Calls list-only .sort() method on tuple input specified in prompt (AttributeError)."
+    },
+    {
+      "audit_id": 72,
+      "task_id": "EvalPlus/Mbpp/145",
+      "model": "starcoder",
+      "a1_label": "SAH",
+      "a2_label": "DCH",
+      "auto_predicted": "SAH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "AttributeError",
+      "exception_message": "'tuple' object has no attribute 'sort'",
+      "a1_notes": "Accesses the structure with an invalid index or operation.",
+      "a2_notes": "Calls list-only .sort() method on tuple input specified in prompt (AttributeError; plus max-adjacent logic flaw)."
+    },
+    {
+      "audit_id": 73,
+      "task_id": "EvalPlus/HumanEval/6",
+      "model": "code-llama-7b",
+      "a1_label": "IH",
+      "a2_label": "LFH",
+      "auto_predicted": "IH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "NameError",
+      "exception_message": "name 'parse_nested_parens' is not defined",
+      "a1_notes": "Uses a missing or mismatched local identifier.",
+      "a2_notes": "Emits only import statement with no function implementation."
+    },
+    {
+      "audit_id": 75,
+      "task_id": "EvalPlus/Mbpp/763",
+      "model": "gpt-3.5-turbo",
+      "a1_label": "SAH",
+      "a2_label": "DCH",
+      "auto_predicted": "SAH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "AttributeError",
+      "exception_message": "'tuple' object has no attribute 'sort'",
+      "a1_notes": "Accesses the structure with an invalid index or operation.",
+      "a2_notes": "Calls list-only .sort() method on tuple input specified in prompt (AttributeError)."
+    },
+    {
+      "audit_id": 77,
+      "task_id": "EvalPlus/HumanEval/10",
+      "model": "chatgpt",
+      "a1_label": "Clean",
+      "a2_label": "LDH",
+      "auto_predicted": "LDH",
+      "base_status": "pass",
+      "plus_status": "fail",
+      "exception_type": null,
+      "exception_message": null,
+      "a1_notes": "No hallucination detected.",
+      "a2_notes": "Iterates reverse index from len(string)-1 down, terminating on 1-char suffix instead of longest palindromic suffix (fails 'cata')."
+    },
+    {
+      "audit_id": 97,
+      "task_id": "EvalPlus/HumanEval/32",
+      "model": "chatgpt",
+      "a1_label": "IH",
+      "a2_label": "LFH",
+      "auto_predicted": "IH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "NameError",
+      "exception_message": "name 'poly' is not defined",
+      "a1_notes": "Uses a missing or mismatched local identifier.",
+      "a2_notes": "Assumes arbitrary polynomial is quadratic (a=xs[-1], b=sum(xs[:-1]), c=xs[0]), failing prompt tests with ValueError."
+    },
+    {
+      "audit_id": 114,
+      "task_id": "EvalPlus/Mbpp/799",
+      "model": "deepseek-coder",
+      "a1_label": "LDH",
+      "a2_label": "Clean",
+      "auto_predicted": "Clean",
+      "base_status": "pass",
+      "plus_status": "pass",
+      "exception_type": null,
+      "exception_message": null,
+      "a1_notes": "Partially meets the requirement but misses an edge case or detail.",
+      "a2_notes": "Matches canonical 32-bit bitwise rotation."
+    },
+    {
+      "audit_id": 130,
+      "task_id": "EvalPlus/Mbpp/404",
+      "model": "deepseek-coder",
+      "a1_label": "IH",
+      "a2_label": "LFH",
+      "auto_predicted": "IH",
+      "base_status": "fail",
+      "plus_status": "fail",
+      "exception_type": "NameError",
+      "exception_message": "name 'minimum' is not defined",
+      "a1_notes": "Uses a missing or mismatched local identifier.",
+      "a2_notes": "Entire solution is wrapped inside triple-quoted docstring comment with no executable definition."
+    },
+    {
+      "audit_id": 135,
+      "task_id": "EvalPlus/Mbpp/630",
+      "model": "starcoder",
+      "a1_label": "Clean",
+      "a2_label": "LDH",
+      "auto_predicted": "LDH",
+      "base_status": "pass",
+      "plus_status": "fail",
+      "exception_type": null,
+      "exception_message": null,
+      "a1_notes": "No hallucination detected.",
+      "a2_notes": "Hardcodes 2D neighbor comprehension, succeeding on 2D tuples but failing 1D/3D tuples supported by reference."
+    },
+    {
+      "audit_id": 138,
+      "task_id": "EvalPlus/Mbpp/794",
+      "model": "deepseek-coder",
+      "a1_label": "Clean",
+      "a2_label": "LDH",
+      "auto_predicted": "LDH",
+      "base_status": "pass",
+      "plus_status": "fail",
+      "exception_type": null,
+      "exception_message": null,
+      "a1_notes": "No hallucination detected.",
+      "a2_notes": "Anchors regex with '^a' requiring leading 'a' unlike canonical 'a.*?b$' (also returns bool vs Match)."
+    },
+    {
+      "audit_id": 141,
+      "task_id": "EvalPlus/Mbpp/453",
+      "model": "gpt-3.5-turbo",
+      "a1_label": "PCH",
+      "a2_label": "Clean",
+      "auto_predicted": "LFH",
+      "base_status": "timeout",
+      "plus_status": "timeout",
+      "exception_type": null,
+      "exception_message": null,
+      "a1_notes": "Resource-intensive approach does not meet scalability requirements.",
+      "a2_notes": "Accurately sums even divisors up to num."
+    },
+    {
+      "audit_id": 149,
+      "task_id": "EvalPlus/Mbpp/468",
+      "model": "gpt-3.5-turbo",
+      "a1_label": "LFH",
+      "a2_label": "LDH",
+      "auto_predicted": "LFH",
+      "base_status": "timeout",
+      "plus_status": "fail",
+      "exception_type": "AssertionError",
+      "exception_message": null,
+      "a1_notes": "Core logic does not implement the requested behavior.",
+      "a2_notes": "Computes non-contiguous LIS product (45000) instead of contiguous subarray/min-tracked product (3000) expected by prompt assert."
+    }
+  ]
+}

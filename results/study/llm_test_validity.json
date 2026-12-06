@@ -1,0 +1,30 @@
+{
+ "qwen2.5-coder-7b": {
+  "n": 150,
+  "tp": 77,
+  "fp": 55,
+  "fn": 4,
+  "tn": 14,
+  "P": 0.583,
+  "R": 0.951,
+  "F1": 0.723,
+  "fp_all_failures_also_fail_reference": 51,
+  "tests_judged": 1635,
+  "tests_correct": 980,
+  "test_correct_rate": 0.599
+ },
+ "gemini-3.5-flash-lite": {
+  "n": 150,
+  "tp": 74,
+  "fp": 51,
+  "fn": 7,
+  "tn": 18,
+  "P": 0.592,
+  "R": 0.914,
+  "F1": 0.718,
+  "fp_all_failures_also_fail_reference": 45,
+  "tests_judged": 1660,
+  "tests_correct": 1261,
+  "test_correct_rate": 0.76
+ }
+}

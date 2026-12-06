@@ -392,7 +392,7 @@ class SelfDebugBaseline(BaseBaseline):
 
         try:
             from google import genai
-            api_key = os.environ.get("GOOGLE_API_KEY", "AIzaSyA4A4AiOWNsThw9kvxwOXta3iCZKTeqciE")
+            api_key = os.environ.get("GOOGLE_API_KEY")
             c = self.client or genai.Client(api_key=api_key)
             system_prompt = (
                 "You are an expert code auditor. Analyze the following user requirement and Python code "

@@ -1120,6 +1120,29 @@ class StaticDetector(ast.NodeVisitor):
                 return lt
         return "unknown"
 
+    def visit_Module(self, node: ast.Module) -> None:
+        # Pre-bind every name the module binds ANYWHERE (comprehension / for / with / except /
+        # walrus / tuple-unpacking targets, lambda and nested-function arguments, functions
+        # defined further down the file). Python resolves these at run time, so the ESH
+        # "not defined or imported" check must not depend on AST visiting order. Without this,
+        # `[c.upper() for c in s]` was reported as ESH for receiver 'c'.
+        for n in ast.walk(node):
+            if isinstance(n, ast.Name) and isinstance(n.ctx, (ast.Store, ast.Del)):
+                self.defined_names.add(n.id)
+            elif isinstance(n, ast.arg):
+                self.defined_names.add(n.arg)
+            elif isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+                self.defined_names.add(n.name)
+            elif isinstance(n, ast.ExceptHandler) and n.name:
+                self.defined_names.add(n.name)
+            elif isinstance(n, (ast.Global, ast.Nonlocal)):
+                self.defined_names.update(n.names)
+            elif isinstance(n, ast.alias):
+                self.defined_names.add((n.asname or n.name).split(".")[0])
+            elif hasattr(ast, "MatchAs") and isinstance(n, ast.MatchAs) and n.name:
+                self.defined_names.add(n.name)
+        self.generic_visit(node)
+
     def visit_Import(self, node: ast.Import) -> None:
         for alias in node.names:
             self.defined_names.add(alias.asname or alias.name)

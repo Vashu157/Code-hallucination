@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Optional Gemini API client initialization
-_api_key = os.environ.get("GOOGLE_API_KEY", "AIzaSyA4A4AiOWNsThw9kvxwOXta3iCZKTeqciE")
+_api_key = os.environ.get("GOOGLE_API_KEY")
 _client = None
 
 def _get_client():

@@ -121,3 +121,21 @@ venv.bak/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Study artefacts that must stay reproducible from the repo
+!results/study/raw/*.jsonl
+!results/study/raw_*/*.jsonl
+
+# ---------------------------------------------------------------------
+# 9. Replication-study run state (local, regenerated, or private)
+# ---------------------------------------------------------------------
+# LLM response cache and per-day request budgets (large; rebuilt by re-running)
+cache/
+# runner lock files and completion markers
+*.pid
+results/study/*_DONE.txt
+# transient report output
+results/study/_report_err.txt
+results/study/report_stdout.txt
+# symlink created by an external tool
+.audit_artifact/node_modules

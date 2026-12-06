@@ -1,0 +1,8132 @@
+[
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/1",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/10",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 51%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/100",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 51%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/0",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/101",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 42%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/102",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/104",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/106",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/107",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/105",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/108",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 29%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/103",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/109",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/11",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/112",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/110",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/113",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/114",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/115",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 51%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/116",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/117",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/119",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/118",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/111",
+  "label": "IH",
+  "why": "NameError: name 'c' is not defined"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/12",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/123",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/120",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 36%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/121",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/122",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 68%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/125",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 70%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/127",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/126",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/129",
+  "label": "ESH",
+  "why": "NameError: name 'heapq' is not defined"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/128",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/131",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/13",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/132",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 91%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/133",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/134",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/135",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/130",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/138",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 71%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/136",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/137",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/124",
+  "label": "ESH",
+  "why": "NameError: name 're' is not defined"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/14",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/140",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 75%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/141",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/142",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/143",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/144",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/146",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/145",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/148",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/149",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/150",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/151",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/153",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/152",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/147",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/155",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 40%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/156",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/154",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 100%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/158",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/157",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/159",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/16",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/160",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 15%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/161",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/162",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/17",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/19",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/18",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/2",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/15",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/139",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/20",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/21",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/22",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 83%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/23",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/26",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/28",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/27",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/163",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/24",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/31",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/29",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/3",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/30",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/32",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/33",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/34",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/35",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/25",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/37",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/38",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/36",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/4",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/40",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/44",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/43",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/42",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/46",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/45",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/5",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/48",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/47",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/49",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 100%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/39",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/52",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/51",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/50",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/53",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/41",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/54",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/59",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/56",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/6",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/57",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/58",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/63",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 6%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/60",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/62",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/61",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/68",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/64",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/65",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/67",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/66",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/55",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/7",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/69",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/70",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/71",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/72",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/75",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 82%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/73",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/74",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/79",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/78",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/80",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/8",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/81",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/84",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/82",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/85",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/86",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 89%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/87",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/76",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/88",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/9",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/89",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/77",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/90",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/91",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 78%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/92",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/93",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/83",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/95",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/97",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 38%)"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/99",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/98",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/96",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/0",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/1",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/10",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/100",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/102",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 61%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/101",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/103",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/104",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/107",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/106",
+  "label": "IH",
+  "why": "NameError: name 'factorial' is not defined"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/108",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 29%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/11",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/109",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 56%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/111",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/110",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 60%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/112",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/113",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/114",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/115",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/116",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "chatgpt::EvalPlus/HumanEval/94",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/117",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 67%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/119",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 91%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/118",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 50%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/12",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/105",
+  "label": "IH",
+  "why": "NameError: name 'get_name' is not defined"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/120",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/123",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 6%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/121",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/122",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/128",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 18%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/125",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 58%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/127",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 28%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/124",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 91%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/126",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/129",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/131",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 89%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/13",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/132",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/134",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 41%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/133",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 10%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/138",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/135",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/139",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/136",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/137",
+  "label": "DCH",
+  "why": "TypeError: '>' not supported between instances of 'str' and 'int'"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/140",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 50%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/141",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 80%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/14",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/142",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/143",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/147",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/144",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 64%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/146",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 46%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/145",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/148",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/149",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/150",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 74%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/151",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 21%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/153",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 39%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/152",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/130",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 6%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/155",
+  "label": "DCH",
+  "why": "ValueError: invalid literal for int() with base 10: '-'"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/154",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/156",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/157",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 100%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/158",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 87%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/159",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 16%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/160",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 15%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/16",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/17",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/161",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 38%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/19",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/162",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/18",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/2",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/20",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 100%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/21",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/22",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 83%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/25",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/23",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/26",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/163",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/28",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/27",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/24",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/15",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/29",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/3",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/30",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/34",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/35",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/33",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/37",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/39",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 42%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/38",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/36",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/41",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/4",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/32",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/40",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/44",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/42",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/46",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/31",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/43",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/45",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/5",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/48",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/47",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/49",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/50",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/52",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/51",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 63%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/53",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/54",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/6",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/59",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/56",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/57",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 96%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/58",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/60",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/62",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/61",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/64",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 16%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/55",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/67",
+  "label": "DCH",
+  "why": "ValueError: invalid literal for int() with base 10: 'and'"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/65",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/66",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/68",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 63%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/7",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/69",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/72",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/70",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/71",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/73",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/75",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/63",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/77",
+  "label": "DCH",
+  "why": "TypeError: type complex doesn't define __round__ method"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/74",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/79",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/78",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/80",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/8",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/83",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/81",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/82",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 38%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/84",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/87",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/85",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/89",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/9",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/90",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/86",
+  "label": "DCH",
+  "why": "TypeError: sequence item 0: expected str instance, list found"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/88",
+  "label": "DCH",
+  "why": "TypeError: 'int' object is not iterable"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/91",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 87%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/92",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/93",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/94",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/95",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/97",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 55%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/99",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/98",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/1",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/96",
+  "label": "IH",
+  "why": "NameError: name 'is_prime' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/0",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/10",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/100",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/101",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/102",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 55%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/106",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/107",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/104",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/105",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 10%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/11",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/109",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/110",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 58%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/103",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/111",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/112",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/113",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/114",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/115",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/116",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/117",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/118",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 52%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/119",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/12",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/120",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 36%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/121",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 17%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/122",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/123",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/124",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/127",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 26%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/125",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 44%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/126",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 96%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/129",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/108",
+  "label": "IH",
+  "why": "NameError: name 'sum_digits' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/128",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/131",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 11%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/13",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/132",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/134",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/135",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/138",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 69%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/136",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/137",
+  "label": "DCH",
+  "why": "TypeError: '>' not supported between instances of 'int' and 'str'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/139",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/14",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/141",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/133",
+  "label": "ESH",
+  "why": "NameError: name 'math' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/142",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/145",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/144",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/140",
+  "label": "ESH",
+  "why": "NameError: name 're' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/147",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/146",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 20%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/149",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 40%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/143",
+  "label": "IH",
+  "why": "NameError: name 'is_prime' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/150",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 74%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/151",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 21%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/148",
+  "label": "IH",
+  "why": "NameError: name 'planets' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/153",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 33%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/152",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/156",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/155",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/154",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/130",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/158",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/157",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 100%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/159",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 58%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/160",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/16",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/161",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/17",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/19",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 15%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/18",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/15",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/2",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/20",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 20%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/21",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/22",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 83%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/163",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/25",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/23",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/26",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/27",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/162",
+  "label": "ESH",
+  "why": "NameError: name 'hashlib' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/28",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/24",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/29",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/3",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/32",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/30",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/34",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/33",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/35",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/39",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 42%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/37",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 6%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/38",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/36",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/4",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/41",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/40",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/42",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/44",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/43",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/31",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/45",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/47",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/48",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/49",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/5",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 12%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/52",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/50",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/51",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/53",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/54",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/56",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/57",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/6",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/46",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/59",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/58",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/60",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/61",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/62",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/55",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/64",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/65",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 24%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/66",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/67",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/7",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/68",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/69",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/70",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/63",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/73",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/74",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/75",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/77",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 44%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/79",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/78",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/71",
+  "label": "ESH",
+  "why": "NameError: name 'math' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/80",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 78%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/81",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/72",
+  "label": "IH",
+  "why": "NameError: name 'is_palindrome' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/83",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/84",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/85",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 9%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/86",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/87",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/88",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 49%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/8",
+  "label": "IH",
+  "why": "NameError: name 'reduce' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/89",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/90",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/9",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/82",
+  "label": "IH",
+  "why": "NameError: name 'is_prime' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/91",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 67%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/92",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/93",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/95",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/96",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/97",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 55%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/98",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/100",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/101",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/99",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/102",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 12%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/103",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 17%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/104",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/105",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/106",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/108",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/109",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 34%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/11",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/111",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/113",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/116",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/118",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/94",
+  "label": "IH",
+  "why": "NameError: name 'is_prime' is not defined"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/119",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/12",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/120",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/126",
+  "label": "IH",
+  "why": "F6: no function named `sum` (defines sum_common_divisors, common_divisors)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/124",
+  "label": "IH",
+  "why": "TypeError: angle_complex() takes 1 positional argument but 2 were given"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/125",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/128",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/127",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/129",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/130",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/131",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 93%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/132",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/133",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/135",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/137",
+  "label": "CBH",
+  "why": "ZeroDivisionError: division by zero"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/123",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 64%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/138",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 80%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/139",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/140",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/14",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 38%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/141",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/142",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/16",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 67%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/145",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 49%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/161",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/165",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/166",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 10%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/162",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/167",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/168",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/17",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/170",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/171",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/172",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/18",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/19",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/2",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/222",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/223",
+  "label": "IH",
+  "why": "UnboundLocalError: cannot access local variable 'first_occurrence' where it is not associated with "
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/224",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/226",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/227",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/230",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/233",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/232",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/234",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/20",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/235",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/237",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 14%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/238",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/240",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/242",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/244",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 11%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/245",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/247",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/250",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/251",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/252",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/160",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/239",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 31%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/253",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/257",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/256",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/259",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/261",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 52%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/262",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/264",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/265",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/266",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/268",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/269",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/260",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/270",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/272",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/273",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/267",
+  "label": "DCH",
+  "why": "TypeError: 'float' object cannot be interpreted as an integer"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/274",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/276",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/277",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/278",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/279",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/280",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/281",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/282",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/283",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/284",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/285",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/286",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 44%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/290",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/271",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/292",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/293",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/294",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/287",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/296",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/297",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/299",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/3",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/301",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 35%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/305",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/306",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 20%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/308",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/309",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/310",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/311",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/312",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/389",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/388",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/390",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/391",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/300",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/394",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/395",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/397",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/4",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/398",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/404",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/405",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/406",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/409",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/410",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 93%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/392",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/412",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/413",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/414",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/418",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/415",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 28%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/419",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/421",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/420",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/422",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/425",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/424",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/426",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/427",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 13%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/428",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/429",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/430",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 14%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/432",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/433",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 78%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/435",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 64%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/436",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/437",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/439",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/441",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/445",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/446",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/447",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/448",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/450",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/451",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/454",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/455",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/453",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/456",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/457",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/458",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/459",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 26%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/460",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/462",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/463",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/465",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/468",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 30%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/470",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/471",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/472",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/473",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 22%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/475",
+  "label": "IH",
+  "why": "F6: no function named `sort_counter` (defines sort_dict_by_value)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/474",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/477",
+  "label": "IH",
+  "why": "F6: no function named `is_lower` (defines to_lower)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/476",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/478",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/479",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/554",
+  "label": "IH",
+  "why": "F6: no function named `Split` (defines get_odd_numbers)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/555",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/556",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/557",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/558",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 82%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/559",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 35%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/56",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/562",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/560",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/564",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/563",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/565",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/566",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/567",
+  "label": "IH",
+  "why": "F6: no function named `issort_list` (defines is_sorted_list)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/569",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/568",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/572",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/57",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/573",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/576",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 12%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/577",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 6%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/578",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/579",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/58",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/580",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/581",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/583",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/585",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/586",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/587",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/588",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/59",
+  "label": "IH",
+  "why": "F6: no function named `is_octagonal` (defines nth_octagonal)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/589",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 14%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/590",
+  "label": "ESH",
+  "why": "AttributeError: module 'cmath' has no attribute 'radians'"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/591",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/593",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 3%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/594",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/592",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/596",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/597",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/598",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/599",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/6",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/600",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/602",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/603",
+  "label": "IH",
+  "why": "F6: no function named `get_ludic` (defines get_lucas)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/604",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/605",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/606",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/607",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/608",
+  "label": "IH",
+  "why": "F6: no function named `bell_Number` (defines bell_number)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/610",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 21%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/611",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/612",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/61",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/614",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/615",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/616",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/618",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/619",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/62",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/620",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/622",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/624",
+  "label": "IH",
+  "why": "F6: no function named `is_upper` (defines to_upper)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/626",
+  "label": "IH",
+  "why": "F6: no function named `triangle_area` (defines largest_triangle_in_semicircle)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/623",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/629",
+  "label": "IH",
+  "why": "F6: no function named `Split` (defines find_even_numbers)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/628",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/63",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/631",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/630",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/632",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/633",
+  "label": "IH",
+  "why": "F6: no function named `pair_xor_Sum` (defines pair_xor_sum)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/637",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 34%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/635",
+  "label": "IH",
+  "why": "NameError: name 'heapify' is not defined"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/639",
+  "label": "IH",
+  "why": "F6: no function named `sample_nam` (defines sum_name_length)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/638",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 50%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/641",
+  "label": "IH",
+  "why": "F6: no function named `is_nonagonal` (defines nth_nonagonal)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/64",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/643",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/644",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/65",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/66",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/67",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/68",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/69",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 16%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/7",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 66%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/70",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/71",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/72",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 33%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/720",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/721",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/722",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/723",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/724",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/725",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/726",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/728",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/730",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/731",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/733",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/732",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/734",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/735",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/737",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/736",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/440",
+  "label": "LFH",
+  "why": "unmapped runtime error LookupError"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/739",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/74",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 87%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/740",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/741",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/742",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/743",
+  "label": "CBH",
+  "why": "ZeroDivisionError: integer modulo by zero"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/744",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/748",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/745",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 21%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/749",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/750",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/75",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/751",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/753",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/754",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/755",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 48%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/752",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/757",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/758",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/759",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 95%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/762",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/760",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/763",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/764",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/765",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/769",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/767",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/77",
+  "label": "IH",
+  "why": "F6: no function named `is_Diff` (defines is_divisible_by_11)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/766",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/770",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/771",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/773",
+  "label": "IH",
+  "why": "F6: no function named `occurance_substring` (defines occurrence_substring)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/772",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/777",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/775",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/778",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/780",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/782",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/781",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/784",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 56%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/787",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/785",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/786",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/788",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/79",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/790",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 86%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/793",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/792",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/791",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/794",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/798",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/799",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/8",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/80",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/800",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/801",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/803",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/804",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/805",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/806",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/807",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/808",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/84",
+  "label": "IH",
+  "why": "F6: no function named `sequence` (defines newman_conway)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/82",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/809",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 89%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/85",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/86",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/87",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/88",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/90",
+  "label": "IH",
+  "why": "F6: no function named `len_log` (defines len_longest_word)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/89",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/9",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/91",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/92",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 31%)"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/93",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/94",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/95",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/96",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/97",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/98",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/99",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/100",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/101",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/102",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 12%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/103",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/104",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/105",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/106",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/109",
+  "label": "IH",
+  "why": "F6: no function named `odd_Equivalent` (defines odd_equivalent)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/108",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/11",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/111",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/113",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/116",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/118",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 81%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/119",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/12",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/120",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/124",
+  "label": "IH",
+  "why": "TypeError: angle_complex() takes 1 positional argument but 2 were given"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/126",
+  "label": "IH",
+  "why": "F6: no function named `sum` (defines sum_common_divisors)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/125",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/127",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/128",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/129",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/130",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/131",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/132",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/133",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/135",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/137",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/138",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 76%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/139",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/14",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/140",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/141",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/142",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/145",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/16",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/161",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/160",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/165",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/162",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/166",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/167",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/168",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/17",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/796",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/797",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/170",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/171",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/172",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/123",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/18",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/19",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/2",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/20",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/223",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/222",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/224",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/226",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/227",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/230",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/233",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/232",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/234",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/237",
+  "label": "IH",
+  "why": "F6: no function named `check_occurences` (defines check_occurrences)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/235",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 56%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/238",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/239",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/240",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/242",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/244",
+  "label": "DCH",
+  "why": "ValueError: isqrt() argument must be nonnegative"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/245",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/247",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/250",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/251",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/252",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "code-llama-7b::EvalPlus/HumanEval/76",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 9%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/HumanEval/76",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 11%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/253",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/256",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/259",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/257",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/260",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/261",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/262",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/264",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/265",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/266",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/267",
+  "label": "DCH",
+  "why": "TypeError: 'float' object cannot be interpreted as an integer"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/269",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/268",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/270",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/273",
+  "label": "IH",
+  "why": "F6: no function named `substract_elements` (defines subtract_elements)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/274",
+  "label": "IH",
+  "why": "F6: no function named `even_binomial_Coeff_Sum` (defines even_binomial_coeff_sum, binomial_coefficient)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/272",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/276",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/277",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/279",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/278",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/281",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/280",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/282",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/283",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/284",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/285",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/286",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/290",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/292",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/271",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/293",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/287",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 84%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/294",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/296",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/297",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/299",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/3",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/301",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/305",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 18%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/300",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/306",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 19%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/308",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/309",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/310",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/311",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 91%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/312",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/388",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/389",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/390",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/391",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/394",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/395",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/255",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/397",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/398",
+  "label": "DCH",
+  "why": "ValueError: invalid literal for int() with base 10: '['"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/4",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/404",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/392",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "deepseek-coder::EvalPlus/Mbpp/255",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/405",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/406",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/410",
+  "label": "DCH",
+  "why": "TypeError: '<' not supported between instances of 'int' and 'str'"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/409",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/412",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/413",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/414",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/415",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/418",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 96%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/419",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/420",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/421",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/422",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/425",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/424",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/426",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/427",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 13%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/428",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/435",
+  "label": "IH",
+  "why": "F6: no function named `last_Digit` (defines last_digit)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/429",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/430",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/432",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/433",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/436",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/437",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/439",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/440",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/441",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/450",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/446",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/447",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/445",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/448",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 44%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/451",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/455",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/454",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/456",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/457",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/458",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/453",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/459",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 26%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/460",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/463",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/462",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/465",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/468",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 30%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/470",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/471",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/472",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/474",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/473",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 65%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/475",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/476",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/477",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/478",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/479",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/554",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/555",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/556",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/557",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/559",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 35%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/558",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/56",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/560",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/562",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/563",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/564",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/565",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/566",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/567",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/568",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/569",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/57",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/572",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/573",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/576",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 96%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/577",
+  "label": "DCH",
+  "why": "TypeError: 'float' object cannot be interpreted as an integer"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/578",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/579",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/583",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/58",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/580",
+  "label": "DCH",
+  "why": "TypeError: unsupported operand type(s) for %: 'tuple' and 'int'"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/581",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/585",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/586",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/587",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/588",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/59",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/590",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/591",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/592",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/593",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 3%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/594",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/589",
+  "label": "DCH",
+  "why": "TypeError: int() argument must be a string, a bytes-like object or a real number, not 'comp"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/597",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/596",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/598",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/600",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/602",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/6",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 84%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/603",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/606",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/604",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/608",
+  "label": "IH",
+  "why": "F6: no function named `bell_Number` (defines bell_number)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/605",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/607",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/611",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/610",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/614",
+  "label": "IH",
+  "why": "F6: no function named `cummulative_sum` (defines cumulative_sum)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/612",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/616",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/615",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/61",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/618",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/619",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/62",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/620",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 4%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/622",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/623",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/624",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/626",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 95%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/628",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/629",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/63",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/631",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 69%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/632",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/630",
+  "label": "DCH",
+  "why": "ValueError: too many values to unpack (expected 2)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/633",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/635",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/637",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/638",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/639",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 4%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/64",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/641",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/643",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/644",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/65",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/66",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/67",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/68",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/69",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/7",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 66%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/70",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/71",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/72",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 46%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/720",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/721",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/722",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 90%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/723",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/724",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/725",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/726",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/728",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/730",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/731",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/732",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/733",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/734",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/735",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 51%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/736",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/739",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/737",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/74",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 78%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/740",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/741",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/742",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/743",
+  "label": "CBH",
+  "why": "ZeroDivisionError: integer modulo by zero"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/744",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/745",
+  "label": "CBH",
+  "why": "ZeroDivisionError: integer modulo by zero"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/748",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 25%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/749",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/75",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/750",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/751",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/752",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/753",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/755",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/754",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/757",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/758",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/762",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/759",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/760",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/763",
+  "label": "DCH",
+  "why": "AttributeError: 'tuple' object has no attribute 'sort'"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/765",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/766",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/764",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/767",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/769",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 69%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/770",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/771",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/77",
+  "label": "DCH",
+  "why": "ValueError: invalid literal for int() with base 10: '-'"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/773",
+  "label": "IH",
+  "why": "F6: no function named `occurance_substring` (defines occurrence_substring)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/772",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/775",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/777",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/778",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/780",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/781",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/782",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/784",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 44%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/785",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/786",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 77%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/787",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/788",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/79",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/793",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/790",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 86%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/791",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 12%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/792",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/794",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/796",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/798",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/797",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/799",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/8",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/80",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/800",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/801",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/803",
+  "label": "DCH",
+  "why": "ValueError: isqrt() argument must be nonnegative"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/804",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/805",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/806",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/807",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/808",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/809",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/82",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/85",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/86",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/87",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/88",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/89",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/9",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/90",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/84",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/91",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/92",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 30%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/93",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/94",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/95",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/96",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/97",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/98",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/99",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 52%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/100",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/101",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/102",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 12%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/103",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 11%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/104",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/105",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/106",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/108",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/109",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/11",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/111",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/113",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/116",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/118",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/119",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/12",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/120",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 32%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/124",
+  "label": "ESH",
+  "why": "NameError: name 'math' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/125",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 81%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/127",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/128",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 47%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/129",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/130",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 96%)"
+ },
+ {
+  "uid": "gpt-3.5-turbo::EvalPlus/Mbpp/599",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/131",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/132",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/133",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/135",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/137",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 23%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/138",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 79%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/139",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/14",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/140",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/141",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/142",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/145",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 14%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/16",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 68%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/160",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/161",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/162",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 6%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/165",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/166",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 10%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/167",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 97%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/168",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/17",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/170",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/171",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/172",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/18",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/19",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/2",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/20",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/222",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/223",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 11%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/224",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/226",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/227",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/230",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/232",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/233",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/234",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/235",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/237",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 14%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/238",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/239",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/240",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/242",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/126",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/244",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 84%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/245",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/247",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/250",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/123",
+  "label": "PCH",
+  "why": "RecursionError: maximum recursion depth exceeded"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/253",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/251",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/252",
+  "label": "ESH",
+  "why": "NameError: name 'math' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/259",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/257",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/256",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/260",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/261",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/262",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/264",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/265",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/268",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/266",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/267",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/269",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/270",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/273",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/272",
+  "label": "SAH",
+  "why": "IndexError: tuple index out of range"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/274",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/276",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/277",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/278",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/279",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/280",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/281",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/282",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/283",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 42%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/271",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/284",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/285",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/286",
+  "label": "IH",
+  "why": "NameError: name 'max_sub_array_sum' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/290",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/292",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/293",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/294",
+  "label": "DCH",
+  "why": "TypeError: '>' not supported between instances of 'int' and 'str'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/296",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/297",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/299",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 19%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/287",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/3",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/300",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/305",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 35%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/301",
+  "label": "DCH",
+  "why": "ValueError: max() iterable argument is empty"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/306",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/308",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 43%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/309",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/310",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/311",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 16%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/312",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/388",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/390",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/391",
+  "label": "SAH",
+  "why": "IndexError: list index out of range"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/394",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/392",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/395",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/398",
+  "label": "DCH",
+  "why": "ValueError: invalid literal for int() with base 10: '['"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/397",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/4",
+  "label": "ESH",
+  "why": "NameError: name 'heapq' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/405",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/404",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/389",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/406",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/410",
+  "label": "DCH",
+  "why": "TypeError: '<' not supported between instances of 'int' and 'str'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/409",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/412",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/413",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/414",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/415",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/418",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/419",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/420",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/421",
+  "label": "DCH",
+  "why": "TypeError: sequence item 2: expected str instance, int found"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/422",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/424",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/425",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/426",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/427",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/428",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/429",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/430",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/432",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/433",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/435",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 64%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/436",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/439",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/437",
+  "label": "DCH",
+  "why": "TypeError: not all arguments converted during string formatting"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/440",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/441",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/446",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 60%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/445",
+  "label": "DCH",
+  "why": "TypeError: can't multiply sequence by non-int of type 'tuple'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/447",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/448",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/450",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/451",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/455",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 88%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/454",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/456",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/457",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/458",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/453",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/459",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/462",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/460",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/463",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/465",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/468",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/470",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/471",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/472",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/473",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 65%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/474",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/475",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/476",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/477",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/478",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/479",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/554",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/555",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/556",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 57%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/557",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/558",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 10%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/559",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 67%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/56",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/560",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/562",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/563",
+  "label": "ESH",
+  "why": "NameError: name 're' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/564",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/565",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/566",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/567",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/568",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/569",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/57",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/573",
+  "label": "DCH",
+  "why": "TypeError: 'list' object is not callable"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/572",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/576",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 81%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/578",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/579",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/58",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/583",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/580",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/255",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 13%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/581",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/587",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/585",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/588",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/59",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/590",
+  "label": "ESH",
+  "why": "NameError: name 'math' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/591",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/589",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 28%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/592",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/593",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/586",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/594",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 28%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/596",
+  "label": "ESH",
+  "why": "NameError: name 'sys' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/597",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/598",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/6",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/600",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/602",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/603",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/604",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/605",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/606",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/607",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/608",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/610",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/611",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/61",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/612",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/614",
+  "label": "DCH",
+  "why": "TypeError: 'int' object is not callable"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/615",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/616",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/618",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/577",
+  "label": "PCH",
+  "why": "RecursionError: maximum recursion depth exceeded"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/619",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/62",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/620",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/622",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/623",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/624",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/626",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 44%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/629",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/628",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/63",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/632",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 45%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/631",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/633",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/630",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 3%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/635",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/637",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 34%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/638",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/639",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 67%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/641",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/64",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/643",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/644",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/65",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/66",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/68",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 94%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/7",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 66%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/69",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 73%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/70",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/72",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 75%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/71",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/722",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/720",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/721",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 7%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/724",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/723",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/725",
+  "label": "ESH",
+  "why": "NameError: name 're' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/730",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 8%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/728",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/726",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/731",
+  "label": "ESH",
+  "why": "NameError: name 'np' is not defined"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/733",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/732",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 33%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/734",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/736",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/735",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 9%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/737",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/739",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/67",
+  "label": "PCH",
+  "why": "RecursionError: maximum recursion depth exceeded"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/74",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 87%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/740",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/741",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 99%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/742",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/743",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 19%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/744",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/748",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/749",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/745",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 38%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/75",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/752",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/750",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/751",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/753",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/754",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 29%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/755",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 48%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/757",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/762",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/758",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/759",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 93%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/760",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/763",
+  "label": "DCH",
+  "why": "AttributeError: 'tuple' object has no attribute 'sort'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/764",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 16%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/765",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/766",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/767",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/769",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 69%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/77",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/770",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 2%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/771",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 93%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/772",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/773",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/775",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/777",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/778",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/781",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/780",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/782",
+  "label": "DCH",
+  "why": "TypeError: 'int' object is not callable"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/784",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 44%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/785",
+  "label": "DCH",
+  "why": "ValueError: invalid literal for int() with base 10: '(7'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/786",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 58%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/787",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 98%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/788",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/79",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/790",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 86%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/793",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/791",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/792",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 86%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/794",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 85%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/796",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/797",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 52%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/798",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/799",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/8",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/80",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 4%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/800",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/803",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/801",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 30%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/804",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/806",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 54%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/805",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 92%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/807",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/808",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/84",
+  "label": "PCH",
+  "why": "F4: timeout survives 20x/2s re-verification"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/82",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/809",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 89%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/85",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/86",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 1%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/87",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/88",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/89",
+  "label": "LFH",
+  "why": "F3: no executable implementation"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/9",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 0%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/90",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/91",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/92",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 31%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/93",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/94",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/95",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/97",
+  "label": "DCH",
+  "why": "TypeError: unhashable type: 'list'"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/96",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/98",
+  "label": "LFH",
+  "why": "F5: runs, wrong on almost everything (pass 5%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/99",
+  "label": "LDH",
+  "why": "F5: runs, wrong on some inputs (pass 52%)"
+ },
+ {
+  "uid": "starcoder::EvalPlus/Mbpp/599",
+  "label": "Clean",
+  "why": "passes all base+plus inputs"
+ }
+]

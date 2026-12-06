@@ -1,0 +1,6 @@
+{
+ "rule": "vis+crash",
+ "model": "qwen2.5-coder:7b",
+ "selected_on": "gold (150, human labels)",
+ "gold_F1": 0.8051948051948052
+}
