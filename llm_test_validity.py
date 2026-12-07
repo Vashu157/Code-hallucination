@@ -21,7 +21,7 @@ ap = argparse.ArgumentParser(); ap.add_argument("--set", default="gold"); SET = 
 in_set = set(rs.eval_set(SET, samples, gold))
 label = (lambda u: gold[u]["gold_is_hallucinated"]) if SET == "gold" else (lambda u: samples[u]["label_bin"])
 out = {"set": SET}
-for slug in ("qwen2.5-coder-7b", "gemini-3.5-flash-lite"):
+for slug in ("qwen2.5-coder-7b", "gemini-3.5-flash-lite", "openai-gpt-oss-120b"):
     path = f"results/study/raw_{slug}/dyn_llm__{SET}.jsonl"
     if not os.path.exists(path):
         continue

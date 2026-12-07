@@ -139,3 +139,6 @@ results/study/_report_err.txt
 results/study/report_stdout.txt
 # symlink created by an external tool
 .audit_artifact/node_modules
+
+# figures the paper includes (all other PDFs stay ignored)
+!paper/fa_vs_q.pdf

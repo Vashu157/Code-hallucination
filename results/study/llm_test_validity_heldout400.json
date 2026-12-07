@@ -13,5 +13,19 @@
   "tests_judged": 4444,
   "tests_correct": 2848,
   "test_correct_rate": 0.641
+ },
+ "openai-gpt-oss-120b": {
+  "n": 151,
+  "tp": 82,
+  "fp": 44,
+  "fn": 4,
+  "tn": 21,
+  "P": 0.651,
+  "R": 0.953,
+  "F1": 0.774,
+  "fp_all_failures_also_fail_reference": 37,
+  "tests_judged": 1594,
+  "tests_correct": 1319,
+  "test_correct_rate": 0.827
  }
 }

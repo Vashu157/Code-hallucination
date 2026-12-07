@@ -10,8 +10,6 @@
 \usepackage{url}
 \usepackage[hidelinks]{hyperref}
 
-% Draft markers: every \todo must be resolved before submission.
-\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 \newcommand{\sdhd}{\textsc{SDHD}}
 \newcommand{\sdhdt}{\textsc{SDHD-T}}
 \newcommand{\sdhdev}{\textsc{SDHD-EV}}
@@ -22,9 +20,14 @@
 \title{What Changes When the Data and the Labels Change?\\
 A Replication of Hybrid Hallucination Detection for LLM-Generated Code}
 
-\author{\IEEEauthorblockN{\todo{Author name}}
-\IEEEauthorblockA{\todo{Affiliation}\\
-\todo{email}}}
+% ---- Author details: edit these three lines only -------------------
+\newcommand{\paperauthor}{Author Name}
+\newcommand{\paperaffiliation}{Department, Institute, City, Country}
+\newcommand{\paperemail}{author@institute.edu}
+% --------------------------------------------------------------------
+\author{\IEEEauthorblockN{\paperauthor}
+\IEEEauthorblockA{\paperaffiliation\\
+\paperemail}}
 
 \maketitle
 
@@ -40,7 +43,11 @@ from 0.674 to 0.824, five times more than any difference between detector varian
 against the reported 0.48, and on this distribution even a perfect static analyser is capped at
 0.37; (iii) the LLM-written tests are the method's weak point: on held-out data the paper's test
 generator flags 71\% of correct programs, and 155 of its 162 false alarms fail only on tests whose
-expected value is wrong, a pattern seen with two different LLMs. Simply running the examples in
+expected value is wrong. The pattern holds for three LLMs from 7B to 120B parameters: raising the
+accuracy of the generated tests from 60\% to 83\% lowers the false-alarm rate on correct code only
+from 80\% to 68\%, and 310 of 312 false alarms contain a test that the reference solution also
+fails. Stronger models stop miscomputing expected values but start expecting exceptions the
+requirement never specifies. Simply running the examples in
 the prompt is significantly better ($p=3\times10^{-10}$). We propose two changes. Typing each
 detected hallucination from its runtime evidence raises per-type macro-F1 by 0.36--0.50 on the
 gold set and by 0.18--0.23 on held-out data. Using the LLM's test inputs only with a crash oracle
@@ -82,14 +89,15 @@ HumanEval+~\cite{chen2021humaneval} and MBPP+, where every program comes with ba
 \noindent Our contributions are:
 \begin{enumerate}
 \item A replication of \sdhd{} on 1{,}626 real model outputs with re-executed labels under three
-explicit label definitions, a 150-item human-adjudicated gold set and a pre-registered 400-item
+explicit label definitions, a 150-item human-adjudicated gold set and a frozen 400-item
 held-out set (Section~\ref{sec:setup}).
 \item Evidence that the label definition dominates detector differences, and that 5.3\% of the
 public EvalPlus labels we started from were caused by sandbox timeouts (RQ1).
 \item A per-type analysis showing why the static stage contributes little here, including a ceiling
 that no static analyser can exceed on this distribution (RQ2).
 \item The finding that the paper's LLM-written tests mostly flag correct code because their expected
-values are wrong, confirmed on held-out data and with two LLMs (RQ3).
+values are wrong, confirmed on held-out data and with three LLMs, together with an analysis of why
+a stronger model does not remove the problem and of how its wrong tests differ (RQ3).
 \item Two simple, reference-free changes: runtime-evidence typing (\sdhdt{}), which holds out of
 sample, and a crash-only use of LLM inputs (\sdhdc{}), whose gain over a simple baseline does not
 (RQ3, RQ4).
@@ -170,7 +178,7 @@ with a per-input limit of $\max(2\,\text{s}, 20\times$ the reference's time$)$. 
 
 We drew 150 pool samples, stratified by the type an automatic classifier predicted, with a fixed
 seed. Two annotators assigned each one of nine classes (Clean or one of the eight types).
-Annotator~1 is the first author. \textbf{Annotator~2 is not a human}: it is an LLM run blind on the
+Annotator~1 is the first author, who labelled all 150 items by hand. \textbf{Annotator~2 is not a human}: it is an LLM run blind on the
 prompt, code and reference solution, without access to Annotator~1's labels, tracebacks or the
 automatic prediction. Agreement was $\kappa=0.873$~\cite{cohen1960kappa} on nine classes and
 $\kappa=0.933$ on the binary task (136 and 145 of 150 exact matches). We settled the 14
@@ -198,7 +206,9 @@ all 1{,}626 samples: the examples in the prompt (\emph{visible}), these plus typ
 mutants, and these plus boundary values.
 
 \textbf{LLMs:} the paper used GPT-3.5. We used \texttt{qwen2.5-coder:7b}~\cite{qwen25coder}, run
-locally, for all LLM components, and \texttt{gemini-3.5-flash-lite} through a free API tier.
+locally, for all LLM components, and \texttt{gemini-3.5-flash-lite} through a free API tier. To
+test whether a much larger model changes the picture, we also ran Algorithm~3 with
+\texttt{gpt-oss-120b} (via the Groq API) on part of the held-out set (Section~\ref{sec:rq3}).
 Temperature is 0 for analysis and 0.7 for generation, and every response is cached. A few malformed
 JSON replies were repaired by re-quoting only; their content was never changed.
 
@@ -334,14 +344,15 @@ Dynamic-only [visible] & 0.960 & 0.593 & 0.733 [0.64, 0.81] & 0.724 \\
 SelfCheck, qwen & 0.682 & 0.185 & 0.291 [0.17, 0.40] & 0.201 \\
 SelfCheck, flash-lite & 0.778 & 0.605 & 0.681 [0.59, 0.76] & 0.201 \\
 SAC$^3$, qwen & 0.682 & 0.185 & 0.291 [0.18, 0.40] & 0.324 \\
-SAC$^3$, flash-lite & \multicolumn{3}{c}{\todo{run in progress}} & 0.324 \\
 \bottomrule
 \end{tabular}
 
 \vspace{2pt}
 \raggedright\scriptsize
 $^\dagger$Rule selected on this set (in-sample); see Table~\ref{tab:heldout}. ``Paper'' is the MBPP
-column of~\cite{yang2026sdhd}. \sdhd{} and \sdhdev{} with Alg.~3 give identical verdicts.
+column of~\cite{yang2026sdhd}. \sdhd{} and \sdhdev{} with Alg.~3 give identical verdicts. SAC$^3$
+needs about six LLM calls per sample; with flash-lite it was stopped by the free tier's daily quota
+after 35 of 150 items, which is too few to report.
 \end{table}
 
 \textbf{Near the paper's F1, but for a different reason.} With either LLM, \sdhd{} with Algorithm~3
@@ -355,16 +366,25 @@ $P \approx 0.59$. With qwen, 55 of the 69 clean programs are flagged.
 \label{tab:oracle}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
-\begin{tabular}{lccc}
+\begin{tabular}{lcccc}
 \toprule
- & Gold, qwen & Gold, flash-lite & Held-out, qwen \\
+ & \multicolumn{2}{c}{Gold} & \multicolumn{2}{c}{Held-out} \\
+ & qwen & flash-lite & qwen & gpt-oss$^\ddagger$ \\
 \midrule
-Tests with correct expected value & 59.9\% & 76.0\% & 64.1\% \\
-\quad (of judged tests) & 980/1635 & 1261/1660 & 2848/4444 \\
-False positives & 55 & 51 & 162 \\
-\quad caused only by wrong tests & 51 & 45 & 155 \\
+Model size & 7B & -- & 7B & 120B \\
+Correct expected values ($q$) & 59.9\% & 76.0\% & 64.1\% & 82.7\% \\
+\quad (of judged tests) & 980/1635 & 1261/1660 & 2848/4444 & 1319/1594 \\
+Correct programs flagged & 55/69 & 51/69 & 162/229 & 44/65 \\
+\quad rate & 80\% & 74\% & 71\% & 68\% \\
+\quad with $\ge 1$ wrong test & 55 & 49 & 162 & 44 \\
+\quad caused only by wrong tests & 51 & 45 & 155 & 37 \\
 \bottomrule
 \end{tabular}
+
+\vspace{2pt}
+\raggedright\scriptsize
+$^\ddagger$151 of the 400 held-out samples: all 121 HumanEval+ samples and 30 MBPP+ samples (the run
+was stopped at the API's daily token limit). A test is wrong if the reference solution fails it.
 \end{table}
 
 \textbf{The false alarms are wrong tests, not wrong code.} We re-ran each generated test against the
@@ -391,13 +411,79 @@ underspecified tasks. That is why we observe 74--80\% rather than 96--99\% of cl
 flagged (55/69 and 51/69 on gold; 162/229 held-out). Equation~\eqref{eq:fa} is therefore a
 pessimistic approximation rather than a prediction, but it shows the structural problem: the
 any-test-fails rule amplifies a small per-test error rate into a large false-alarm rate, and
-adding tests makes it worse. To test this directly, we are re-running Algorithm~3 with a much
-larger model, \texttt{gpt-oss-120b}, on the 400 held-out and 150 gold samples. \todo{report its test
-accuracy $q$, false-alarm rate and F1 when the run finishes, and update this paragraph.}
+adding tests makes it worse.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fa_vs_q.pdf}
+\caption{False-alarm rate of Algorithm~3 on correct programs against the accuracy $q$ of the LLM's
+generated tests. Dashed: $1-q^{12}$ (independent errors). A 23-point gain in $q$ lowers the
+false-alarm rate by 12 points.}
+\label{fig:faq}
+\end{figure}
+
+\textbf{A 17$\times$ larger model.} To test this directly, we re-ran Algorithm~3 with
+\texttt{gpt-oss-120b} on the held-out set. We stopped after 151 samples because of the API's daily
+token limit. Because the run processed the held-out list in benchmark order, these 151 are all 121
+HumanEval+ held-out samples and 30 MBPP+ ones, not a random subset; we therefore compare
+\texttt{gpt-oss-120b} with qwen only on exactly these 151 samples. Its tests are far more accurate
+($q=0.83$ against 0.64; Table~\ref{tab:oracle}), yet it still flags 44 of the 65 correct programs
+(68\%, against 74\% for qwen), and every one of these false alarms contains a test that the reference
+also fails. Paired on the same samples, the two models reach almost the same F1 with the paper's rule
+(0.774 against 0.765), with \sdhdc{} (0.735 against 0.738) and with the prompt examples alone (0.732);
+no pairwise difference is significant (McNemar $p\ge0.18$). These 151 samples are 57\% hallucinated,
+against 43\% in the full held-out set, which favours a high-recall rule; their F1 values are
+therefore not comparable with Table~\ref{tab:heldout}, only with each other.
+
+Fig.~\ref{fig:faq} puts the four runs together. Test accuracy rises from 0.60 to 0.83, while the
+false-alarm rate on correct code falls only from 0.80 to 0.68. All four points lie below the
+independent-error curve, as expected from the clustering of wrong tests, but far above what a usable
+detector needs. Across all runs, 310 of the 312 correct programs that Algorithm~3 flags contain at
+least one test that the reference solution fails as well.
 
 Removing the tests that ask for an exception the requirement never specifies (``valid inputs
 only'') helps flash-lite substantially (F1 0.811; 28 against 3 corrections, $p=5\times10^{-6}$),
 but not qwen (0.729, $p=0.34$). Which tests are harmful thus depends on the model.
+
+\begin{table}[t]
+\centering
+\caption{Why generated tests are wrong: every test that fails on the reference solution, by cause.}
+\label{tab:wrongtests}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{Gold} & \multicolumn{2}{c}{Held-out} \\
+Cause & qwen & flash-lite & qwen & gpt-oss \\
+\midrule
+Wrong expected value & 52\% & 29\% & 54\% & 17\% \\
+\quad off by $\le 1$ or $\le 1\%$ & 9\% & 8\% & 7\% & 4\% \\
+\quad flipped boolean & 6\% & 3\% & 5\% & 0\% \\
+Wrong type of expected value & 13\% & 5\% & 11\% & 10\% \\
+Expects an unspecified exception & 9\% & 35\% & 14\% & 53\% \\
+Input outside the specification & 10\% & 22\% & 9\% & 15\% \\
+Timeout & 0\% & 0\% & 0\% & 1\% \\
+\midrule
+Wrong tests & 655 & 399 & 1{,}595 & 273 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\raggedright\scriptsize
+``Input outside the specification'': the reference itself raises on the input. ``Expects an
+unspecified exception'': the test expects an exception, but the reference returns normally.
+\end{table}
+
+\textbf{Stronger models are wrong in a different way.} Table~\ref{tab:wrongtests} classifies every
+test that the reference solution fails. For qwen, two thirds of the wrong tests carry a miscomputed
+expected value (wrong value, off-by-one, flipped boolean). For flash-lite and \texttt{gpt-oss-120b},
+the largest group is tests that expect an exception, typically a \texttt{ValueError} or
+\texttt{TypeError} for an empty, negative or ill-typed input, although the requirement specifies no
+such behaviour: 35\% and 53\% of their wrong tests. A further 15--22\% use inputs that the
+requirement excludes, on which even the reference crashes. A stronger model thus stops miscomputing
+the answer and starts \emph{inventing} defensive behaviour that the specification does not ask for.
+Both kinds of test fail on correct code, so the false-alarm rate barely moves. It also explains why
+removing exception-expecting tests helps flash-lite much more than qwen.
 
 \textbf{The prompt's examples are a better oracle.} On the gold set, \sdhd{}[visible] is right where
 \sdhd{}[Alg.~3] is wrong 54 times, and the reverse happens 28 times (qwen, $p=0.005$).
@@ -430,7 +516,7 @@ if a prompt example fails, or if the program crashes or hangs on an LLM input th
 expect to raise. The LLM's expected values are ignored. We froze this choice and then evaluated it
 on the 400 held-out samples (Table~\ref{tab:heldout}).
 
-On held-out data the paper's rule flags 163 of 229 clean programs (71\%), with $P=0.50$ and F1
+On held-out data the paper's rule flags 162 of 229 clean programs (71\%), with $P=0.50$ and F1
 0.656. \sdhdc{} is significantly better than the paper's rule: 143 against 57 corrections, F1 0.725,
 $p=10^{-9}$. It is \emph{not} better than running the prompt's examples alone (F1 0.729; 10 against
 19 corrections, $p=0.14$). Its advantage over that baseline on the gold set (0.805 against 0.756)
@@ -444,7 +530,10 @@ reaches F1 0.681, much higher than reported in~\cite{yang2026sdhd}, and is stati
 the LLM.
 
 \emph{Answer to RQ3:} the LLM-written test oracle is \sdhd{}'s weak point. Most of its false alarms
-come from wrong expected values, consistently across two LLMs and on held-out data. Discarding
+come from wrong expected values, consistently across three LLMs from 7B to 120B parameters and on
+held-out data. A more accurate test generator barely helps, because the any-test-fails rule needs
+\emph{every} test to be right, and stronger models replace miscomputed values with invented
+exception requirements. Discarding
 those values removes most of the damage. Once that is done, LLM-generated inputs add nothing
 measurable beyond the examples the prompt already contains.
 
@@ -515,6 +604,13 @@ against a reference, as we do here for analysis, should be standard practice. A 
 the problem by using generated inputs only with implicit oracles such as crashes, hangs and
 exceptions.
 
+\textbf{Constrain what generated tests may assume.} The wrong tests of the stronger models are
+mostly not miscalculations but invented requirements: an exception for an empty or negative input,
+or an input the specification excludes (Table~\ref{tab:wrongtests}). A test generator should be
+told, or a filter should check, that every expected exception and every input class is grounded in
+the requirement text. Such grounding is cheaper than a larger model, and Fig.~\ref{fig:faq} suggests
+that a larger model alone will not close the gap.
+
 \textbf{More tests are not automatically better.} Adding type-aware mutants to the prompt examples
 made 45 previously correct verdicts wrong and fixed 16 ($p=3\times10^{-4}$). Adding boundary values
 made 73 correct verdicts wrong and fixed 25 ($p=10^{-6}$). A crash on an input outside the
@@ -531,11 +627,17 @@ subtler mistakes that the prompt's examples do not exercise.
 and a blind LLM. Disagreements were settled by written rules and re-execution, but a second human
 annotator would strengthen the gold set.
 
-\textbf{Model strength.} We used a local 7B model and a free API model instead of GPT-3.5. Both give
-nearly the same Algorithm~3 F1 despite different test accuracy, and Equation~\eqref{eq:fa} explains
-why: the decision rule, not only the model, drives the false-alarm rate. A stronger model writes
-more correct expected values; our \texttt{gpt-oss-120b} run (Section~\ref{sec:rq3}) measures how much this
-helps. \todo{update with the gpt-oss-120b result.}
+\textbf{Model strength.} We used a local 7B model, a free API model and \texttt{gpt-oss-120b}
+instead of GPT-3.5. Test accuracy ranges from 0.60 to 0.83 across them, while the false-alarm rate
+stays between 0.68 and 0.80 (Fig.~\ref{fig:faq}). A model writing nearly perfect tests
+($q \ge 0.99$) could behave differently, but none of the three approaches that. The
+\texttt{gpt-oss-120b} result rests on 151 held-out samples, mostly HumanEval+, with a higher share
+of hallucinated programs than the full set. We therefore compare it with qwen only on the same
+samples, and do not claim that its numbers carry over to MBPP+.
+
+\textbf{Automatic wrong-test categories.} Table~\ref{tab:wrongtests} is produced by rules that
+compare each test's expectation with the reference's behaviour. They separate exceptions, types and
+values reliably, but cannot tell an ambiguous requirement from a misread one.
 
 \textbf{Implementation differences.} The authors' implementation was not available to us; we
 implemented the rules from their description. Our static stage catches few input-dependent types,
@@ -544,19 +646,42 @@ and part of the static gap may come from our implementation.
 \textbf{Selection.} \sdhdc{} was chosen from twelve rules on the gold set. We therefore report its
 held-out performance, where it does not beat the simple baseline.
 
-\textbf{Scope.} EvalPlus contains single-function Python tasks. Repository-level code, other
-languages and the paper's CodeHaluEval and HalluCode sets are not covered. Several types have very
+\textbf{Scope.} EvalPlus contains single-function Python tasks. Repository-level code and other
+languages are not covered. Neither are the paper's own datasets: MBPP ships neither generated code
+nor hallucination labels, HalluCode has not been released, and the CodeHaluEval copy available to
+us (8{,}883 rows over 670 tasks, against 699 in the paper) contains no generated code to inspect.
+Our results therefore show how \sdhd{} behaves on a different, well-labelled distribution; they do
+not contradict the numbers reported on the original data. We also did not measure efficiency. Several types have very
 small support in the gold set (SAH 4, ESH 4, PCH 6, CBH 0).
 
 % =====================================================================
 \section{Related Work}
 
-CodeHalu~\cite{tian2024codehalu} defines code hallucinations through execution-based verification.
-SelfCheckGPT~\cite{manakul2023selfcheckgpt} and SAC$^3$~\cite{zhang2023sac3} detect hallucinations from
-the consistency of sampled outputs. EvalPlus~\cite{liu2023evalplus} showed that a few tests per task
+\textbf{Hallucinations in generated code.} Hallucination was first studied for natural-language
+generation~\cite{ji2023survey}. For code, CodeHalu~\cite{tian2024codehalu} defines hallucinations
+through execution-based verification and contributes the CodeHaluEval benchmark. Liu et
+al.~\cite{liu2024hallucode} build a taxonomy from manually analysed outputs and introduce HalluCode;
+Zhang et al.~\cite{zhang2024practical} study hallucinations in repository-level, practical code
+generation. \sdhd{}~\cite{yang2026sdhd} adopts an eight-type taxonomy and is, to our knowledge, the
+first detector that combines static analysis with generated tests. We replicate it rather than
+propose a new detector.
+
+\textbf{Black-box hallucination detection.} SelfCheckGPT~\cite{manakul2023selfcheckgpt} and
+SAC$^3$~\cite{zhang2023sac3} detect hallucinations from the consistency of sampled or cross-checked
+outputs, without access to an oracle. We adapt both to code as baselines and find their performance
+depends strongly on the LLM behind them.
+
+\textbf{Generated tests and the oracle problem.} CodeT~\cite{chen2023codet} uses LLM-generated tests
+to rank candidate programs, which tolerates individual wrong tests because it aggregates agreement
+over many programs. \sdhd{} instead turns any single failing test into a verdict, which is why wrong
+expected values hurt it so much. Deciding the expected outcome of a test is the classic test-oracle
+problem~\cite{barr2015oracle}; our RQ3 measures it directly for LLM-written tests.
+
+\textbf{Benchmarks and replication.} EvalPlus~\cite{liu2023evalplus} showed that a few tests per task
 overestimate functional correctness. Our RQ1 shows the same effect for hallucination detection.
-The test-oracle problem~\cite{barr2015oracle}, deciding the expected outcome of a test, is exactly
-where LLM-generated tests fail in our study.
+Replications that change data and measurement are how empirical software engineering establishes
+which results generalise~\cite{shepperd2018replication}; ours shows that \sdhd{}'s headline number
+does, while its explanation does not.
 
 % =====================================================================
 \section{Conclusion}
@@ -565,12 +690,14 @@ Replicated on 1{,}626 real model outputs with explicit oracles, \sdhd{}'s headli
 in magnitude but not in substance. The score depends more on the label definition than on the
 method. The static stage is nearly inert on realistic code. And the LLM-written tests flag most
 correct programs because their expected values are wrong, which a frozen held-out test confirms.
+A 17$\times$ larger model raises test accuracy from 0.64 to 0.83 but leaves two thirds of correct
+programs flagged: its errors shift from miscomputed values to invented exception requirements.
 Typing hallucinations from runtime evidence is a cheap improvement that holds out of sample.
 Distrusting LLM-written expected values recovers precision, but on this data it adds nothing over
 the examples already in the prompt.
 
 \textbf{Data availability.} All scripts, the gold and held-out labels, and the raw outputs of every
-detector are available at \todo{repository URL}; every number in this paper can be recomputed from
+detector are available at \url{https://github.com/Vashu157/Code-hallucination}; every number in this paper can be recomputed from
 them without querying an LLM.
 
 \bibliographystyle{IEEEtran}
