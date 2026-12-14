@@ -1,307 +1,316 @@
-# Findings report: replicating SDHD on EvalPlus
+# Replicating SDHD on EvalPlus: what we found
 
-*Status as of 8 Dec 2026. Every number comes from files in `results/study/`. The paper is in `paper/main.tex`.*
+*December 2026. All numbers in this report come from the files in `results/study/`, and the full
+write-up is the paper in `paper/main.tex`.*
 
-**Contents**
-1. The claim in one sentence
-2. Background: the problem SDHD solves
-3. The problem we set out to study
-4. Approach, step by step
-5. What we did differently from the paper
-6. Problems we ran into and how we handled them
-7. Findings 1–4
-8. What is still open
-9. Reproduce
+## In short
 
-## The claim in one sentence
+SDHD's headline F1 reproduces on our data, but the explanation behind it does not. On EvalPlus the
+static half of the detector barely does anything, and most of what the dynamic half flags as
+"hallucinated" is correct code that fails a wrong test written by the LLM. We checked this with three
+LLMs, from a 7B model up to a 120B one, and a better test-writing model doesn't make the problem go
+away.
 
-SDHD's headline F1 reproduces. But on EvalPlus its static half contributes almost nothing, and its
-dynamic half mostly detects **wrong LLM-generated tests rather than wrong code**. This holds across
-three LLMs from 7B to 120B parameters, and a better test-writing model does not fix it.
+## Where this started
 
-## Background: the problem SDHD solves
+LLMs write code that looks right and isn't. Sometimes it calls a function that doesn't exist,
+sometimes it reads past the end of a list, and sometimes it just returns the wrong answer. Yang et al.
+call these *code hallucinations*. In their IEEE TSE 2026 paper they sort them into eight types and
+propose SDHD to catch them. SDHD works in two stages:
 
-LLMs write code that looks right but is not: calling functions that don't exist, indexing past the
-end of a list, or returning the wrong answer. Yang et al. call these **code hallucinations**, sort
-them into 8 types, and propose **SDHD** (IEEE TSE 2026) to detect them automatically:
+- a **static stage**, which analyses the code without running it and looks for type, access, identity,
+  import and resource problems;
+- a **dynamic stage** (their Algorithm 3), where an LLM reads the task description, writes about a
+  dozen tests with inputs and expected outputs, and runs the code on them. If any test fails, the
+  code is flagged.
 
-- **Static stage:** analyse the code without running it (SSA form, six rules) to find type, access,
-  identity, import and resource errors.
-- **Dynamic stage (Algorithm 3):** an LLM reads the task description, writes about 12 tests with
-  inputs and expected outputs, and the code is run on them. Any failing test flags the code.
-- **Decision:** the code is hallucinated if either stage fires.
+Code counts as hallucinated if either stage fires. On MBPP the paper reports an F1 of 0.776, ahead of
+CodeHalu, SelfCheckGPT and SAC3.
 
-They report F1 0.776 on MBPP, ahead of CodeHalu, SelfCheckGPT and SAC3.
+## Why we didn't take that number at face value
 
-## The problem we set out to study
+When we read the paper closely, three things bothered us.
 
-The paper's number is hard to interpret, for three reasons:
+First, we couldn't tell what data the number came from. The paper doesn't say which model generated
+the MBPP code it evaluates, or how the "hallucinated" labels were decided, and MBPP itself ships
+neither.
 
-1. **The data is not specified.** The paper does not say which model generated the MBPP code or how
-   the hallucination labels were made. MBPP itself ships neither.
-2. **The labels are weak.** MBPP has 3 asserts per task, so "hallucinated" there means "fails one of
-   three tests". Subtle errors pass.
-3. **The test oracle is never checked.** Algorithm 3 trusts the LLM's expected outputs, but the paper
-   never measures whether those expected outputs are correct.
+Second, MBPP has only three asserts per task. "Hallucinated" there really means "failed one of three
+tests", which lets a lot of subtle bugs through.
 
-**Goal:** replicate SDHD on data where the generating model, the labels and the reference solutions
-are all known, and find out which of its conclusions survive. Where they don't, propose a fix.
+Third, nobody checks the tests. Algorithm 3 trusts whatever expected output the LLM writes, and the
+paper never measures how often those expected outputs are actually right.
 
-Four research questions:
+So we set out to rerun SDHD on data where we knew the generating model, the labels and the correct
+answers, and see which of its conclusions held up. Where they didn't, we wanted to offer a fix rather
+than just a complaint. That gave us four questions:
 
-| RQ | Question |
-|---|---|
-| RQ1 | How much do the label definition and label noise change measured performance? |
-| RQ2 | What does the static stage contribute on realistic model output, and why? |
-| RQ3 | How reliable are the tests the LLM writes, and can their weakness be avoided? |
-| RQ4 | Can the hallucination *type* be predicted better from runtime evidence? |
+1. How much does the way you define "hallucinated" change the score? (RQ1)
+2. What does the static stage actually contribute on realistic code, and why? (RQ2)
+3. How reliable are the tests the LLM writes, and can we work around them? (RQ3)
+4. Can we tell *which kind* of hallucination it is more accurately by looking at what happened at
+   runtime? (RQ4)
 
-## Approach, step by step
+## How we went about it
 
-| Step | What we did | Why |
+We worked through it in roughly this order.
+
+**The data.** We used the model outputs that EvalPlus has released: 1,626 programs written by six
+different models for 542 HumanEval+ and MBPP+ tasks. Every program comes with a reference solution
+and hundreds of extra test inputs, which is exactly what MBPP is missing.
+
+**The labels.** We re-ran every program against all the base and extended tests with generous time
+limits. Rather than pick one definition of "hallucinated", we kept three, so we could see how much the
+choice alone moves the score.
+
+**Rebuilding SDHD.** The authors' code wasn't available, so we built SDHD from the paper's description:
+the SSA-based static analyser with its six rules, Algorithm 3, the union rule, and the two baselines
+(SelfCheckGPT and SAC3).
+
+**A gold set.** We drew 150 programs, stratified by type and with a fixed seed. I labelled all 150 by
+hand. A second, blind pass was done by an LLM, and the 14 cases where we disagreed were settled by
+written rules. Agreement was κ = 0.873.
+
+**Running the LLM parts.** The paper used GPT-3.5. We didn't have a budget for that, so we used
+qwen2.5-coder:7b locally and gemini-3.5-flash-lite through its free tier, both on the gold set.
+
+**Checking the tests.** This is where things got interesting. We took every test the LLM wrote and
+ran it against the *reference* solution. If the reference fails a test, the test is wrong. This was
+only for analysis; no detector ever sees the reference.
+
+**Trying fixes.** We built two changes. SDHD-T reads the hallucination type from the runtime error.
+For SDHD-C we tried 12 ways of trusting the LLM's tests less, picked the best one on the gold set and
+froze it.
+
+**A held-out test.** To make sure we weren't fooling ourselves, we drew 400 more programs with seed 42,
+froze the list before running anything on it, and then tested the frozen rule there.
+
+**A much bigger model.** To check whether a stronger LLM fixes things, we ran Algorithm 3 with
+gpt-oss-120b on part of the held-out set.
+
+**Understanding why.** Finally, we plotted false alarms against test accuracy and sorted every wrong
+test by what went wrong.
+
+Throughout, every comparison comes with bootstrap confidence intervals, and paired comparisons use
+McNemar's test or a paired bootstrap.
+
+Compared with the original paper, the main differences look like this:
+
+| | SDHD paper | This replication |
 |---|---|---|
-| 1. Data | Took EvalPlus's released model outputs: 1,626 programs from 6 models on 542 HumanEval+ / MBPP+ tasks | Known generating model, a reference solution and hundreds of extra test inputs per task |
-| 2. Labels | Re-executed every program on all base and extended inputs with generous time limits; kept three label definitions | To measure how much the label definition alone moves F1 (RQ1) |
-| 3. Re-implementation | Rebuilt SDHD from the paper's description: SSA static analyser with six rules, Algorithm 3, union rule, and the SelfCheckGPT and SAC3 baselines | The authors' code was not available |
-| 4. Gold set | Drew 150 samples (stratified, fixed seed). Annotator 1 (the author) labelled them by hand; Annotator 2 was a blind LLM; 14 disagreements settled by written rules (κ = 0.873) | A trustworthy, human-checked set for the LLM experiments |
-| 5. LLM runs | Ran Algorithm 3 and the baselines with qwen2.5-coder:7b (local) and gemini-3.5-flash-lite (free API) on the gold set | The paper used GPT-3.5; we needed free or local models |
-| 6. Test-oracle check | Re-ran every LLM-generated test against the reference solution (analysis only; no detector sees it) | To find out *why* Algorithm 3 has so many false alarms (RQ3) |
-| 7. Proposed fixes | Designed SDHD-T (type from the runtime error) and scored 12 oracle-robust rules on gold; froze the best as SDHD-C | A fix is more convincing than a criticism alone |
-| 8. Held-out test | Drew 400 further samples (seed 42), froze the list, then ran Algorithm 3 on them and scored the frozen rule | To check that gold-set results are not overfitting |
-| 9. Larger model | Ran Algorithm 3 with gpt-oss-120b on 151 held-out samples | To test whether a stronger model removes the problem |
-| 10. Explanation | Plotted false alarms against test accuracy; categorised every wrong test | To explain *why* a stronger model doesn't help |
-| 11. Statistics | Bootstrap 95% CIs, exact McNemar, paired bootstrap throughout | So every comparison has a significance test |
-
-## What we did differently from the paper
-
-| | SDHD paper (Yang et al., TSE 2026) | This replication |
-|---|---|---|
-| Data | MBPP; the code-generating model and the labelling are not stated | 1,626 programs from 6 models, EvalPlus (HumanEval+ / MBPP+) |
-| Labels | 3 asserts per task | Re-executed under 3 explicit definitions; 5.3% of public labels corrected |
-| Evaluation sets | One set | 150-item human-adjudicated gold set + frozen random 400-item held-out set |
-| Statistics | Point estimates | Bootstrap 95% CIs, exact McNemar, paired bootstrap |
-| Test-oracle check | None | Every LLM test re-run on the reference solution (analysis only) |
+| Data | MBPP; generating model and labelling not stated | 1,626 programs from 6 models on HumanEval+ / MBPP+ |
+| Labels | 3 asserts per task | Re-run under 3 explicit definitions; 5.3% of public labels corrected |
+| Evaluation | One set | 150-item hand-labelled gold set plus a frozen 400-item held-out set |
+| Statistics | Point estimates | Confidence intervals and paired significance tests |
+| Checking the tests | Not done | Every LLM test checked against the reference solution |
 | LLMs | GPT-3.5 | qwen2.5-coder-7b, gemini-3.5-flash-lite, gpt-oss-120b |
 
-## Problems we ran into and how we handled them
+## What got in the way
 
-**Data and labels**
+Not everything went smoothly, and some of these problems shaped the results, so they're worth
+recording.
 
-| Problem | Effect | How we handled it |
+**We couldn't use the paper's own data.** MBPP has no generated code or labels, HalluCode was never
+released, and the copy of CodeHaluEval we could get has no generated code in it. That's why we moved
+to EvalPlus. It also means our results describe how SDHD behaves on a different, well-labelled
+dataset; they don't prove the paper's own numbers wrong.
+
+**The public labels had errors.** 86 of them (5.3%) marked programs as failing only because the
+original sandbox timed out. When we re-ran them with sensible limits, every one passed. We also found
+139 programs that pass every basic test but fail the extended ones, which is exactly the kind of bug
+a three-assert benchmark never sees. And one HumanEval task (116) has a docstring example that
+contradicts its own reference solution; we left it in and noted it rather than editing the benchmark.
+
+**The static analyser we started from had a bug.** It treated names defined inside comprehensions,
+loops, `with` blocks, lambdas, or later in the file as undefined. That one bug caused 25 of the 37
+static false positives. We fixed it and report the fix.
+
+**The 7B model's JSON was messy.** It often returned Python-style literals, missing commas or
+unescaped code. We added a repair step that only fixes quoting and never changes content. All 1,743
+cached replies now parse.
+
+**Free tiers are slow and fragile.** Gemini's free tier allows about 475 requests a day, and SAC3 needs
+about six per sample, so that run stopped at 35 of 150 and we left it out of the paper. A network
+outage once burned a whole day's quota on failed calls, so failed calls are now retried and not
+counted. On Groq we hit "request too large" errors and once mistook a token limit for a daily quota,
+which put the run to sleep for 21 hours. With about 200k tokens a day, gpt-oss managed roughly 60
+samples a day, so we stopped it at 151 of the 400. Because everything is cached, any run can be
+stopped and picked up again where it left off.
+
+**Some things limit how far we can push the conclusions.** The second annotator is an LLM, not a
+second person. Picking the best of 12 rules on only 150 items is bound to look optimistic, which is
+exactly why we froze the choice and tested it on held-out data. Two of the typing rules were adjusted
+after looking at the gold set, so we quote the held-out typing gain rather than the gold one. And the
+cross-file analyser, one of the original aims of the project, can't really be tested on single-file
+EvalPlus tasks. It's implemented and passes its 13 unit tests, but it still needs a multi-file
+benchmark.
+
+## Finding 1: the definition of "hallucinated" matters more than the detector
+
+Every program needs a true label before you can score a detector, and that label depends on which
+tests you run. We kept three versions:
+
+| Label definition | Programs counted as hallucinated (of 1,626) | What it means |
 |---|---|---|
-| The paper's datasets are not usable: MBPP has no generated code or labels, HalluCode was never released, the CodeHaluEval copy has no generated-code field | We could not run on the paper's data | Used EvalPlus, where code, model and reference are all known; stated in the paper that we test a different distribution |
-| 86 public EvalPlus labels (5.3%) were wrong because the original sandbox timed out | Every dynamic detector lost 0.02–0.05 F1 | Re-executed all 1,626 programs with time limits of max(2 s, 20× the reference's time) |
-| 139 programs pass every base test but fail extended inputs | A few-assert oracle calls them correct | Kept three label definitions and reported all of them (Finding 1) |
-| HumanEval/116's docstring example contradicts its own reference | One false positive for every visible-test detector | Kept it and documented it, rather than editing the benchmark |
+| Base-only | 569 | Fails the original few tests (closest to the paper's setting) |
+| Re-verified (our default) | 708 | Fails the base or the extended tests, re-run by us |
+| Original public | 794 | The labels EvalPlus published |
 
-**Implementation**
+Then we scored the exact same detector outputs against each one:
 
-| Problem | Effect | How we handled it |
-|---|---|---|
-| The authors' code is not available | Our version may differ from theirs | Implemented strictly from the paper's description; listed it as a threat to validity |
-| Scope bug in the inherited static analyser: names bound in comprehensions, loops, `with`, lambdas or later definitions were treated as undefined | Caused 25 of 37 static false positives | Fixed with a binding pre-pass; reported the bug and its effect |
-| The local 7B model often returned malformed JSON (Python literals, missing commas, unescaped code) | Samples failed to parse | Layered repair that only re-quotes, never changes content; all 1,743 cached replies now parse |
-| Paths containing spaces broke subprocess calls | The report step failed | Switched to argument-list `subprocess` calls |
-
-**LLM access and cost**
-
-| Problem | Effect | How we handled it |
-|---|---|---|
-| No GPT-3.5 budget | Could not use the paper's model | Used qwen (local), gemini-flash-lite (free) and gpt-oss-120b (free Groq tier) |
-| Gemini free tier: about 475 requests/day | SAC3 (≈ 6 calls per sample) stopped at 35/150 | Dropped the SAC3 flash-lite row from the paper; the claims don't depend on it |
-| A network outage after a restart used up the Gemini quota on failed calls | A day's budget lost | Network errors are now retried and refunded, not counted |
-| Groq: "request too large" (413) and a token-per-day limit mistaken for a request quota (a 21-hour sleep) | Runs stalled | Sized replies to the 8k tokens/min limit; wait only for the rolling window |
-| Groq's ~200k tokens/day allow only ~60 samples/day | gpt-oss covers 151 of 400 held-out samples, mostly HumanEval+ | Compared gpt-oss with qwen only on the same 151 samples, and say so |
-| Every runner can be interrupted (laptop restarts) | Lost progress | All replies cached; runs resume where they stopped; one runner per model enforced with a lock |
-
-**Validity**
-
-| Problem | Effect | How we handled it |
-|---|---|---|
-| No second human annotator | Agreement is human-vs-LLM | Annotator 2 ran blind; disagreements settled by written rules; disclosed in the paper |
-| Choosing the best of 12 rules on 150 items is optimistic | SDHD-C's gold advantage (0.805) could be luck | Froze the choice, then tested on 400 unseen samples. It held against the paper's rule but not against visible tests, and we report exactly that |
-| Two typing rules were corrected after looking at gold | The gold typing gain is partly in-sample | Quote the held-out gain (+0.23), not the gold one (+0.50) |
-| The independent-error formula 1 − q^n over-predicts false alarms | A naive claim would be wrong | Present it as an upper bound; show the measured points (Figure) |
-| The cross-file analyser cannot be evaluated on single-file EvalPlus | That original project aim is not tested | Implemented and unit-tested (13 tests); evaluation left to a multi-file benchmark |
-
-## Finding 1: the label definition matters more than the method
-
-**What "how hallucinated is defined" means.** To score a detector, every program needs a true label:
-hallucinated or not. That label comes from running tests against the program, and which tests you
-run changes the answer:
-
-| Label definition | Hallucinated (of 1,626) | Meaning |
-|---|---|---|
-| Base-only | 569 | Fails the original few tests (close to MBPP's 3 asserts, the paper's setting) |
-| Re-verified (our default) | 708 | Fails base **or** extended EvalPlus tests, re-run by us with generous time limits |
-| Original public | 794 | EvalPlus's published labels |
-
-The same detector outputs, scored against each label set (pool, N = 1,626):
-
-| System | Original | Re-verified | Base-only |
+| Detector | Original | Re-verified | Base-only |
 |---|---|---|---|
 | Dynamic-only [visible] | 0.666 | 0.717 | 0.815 |
 | SDHD [visible] | 0.675 | 0.724 | 0.814 |
 | SDHD-EV [visible] | 0.674 | 0.725 | 0.824 |
 
-- One detector's F1 moves by up to **0.15** (0.674 → 0.824) without any change to the detector.
-- The largest gap between any two detector variants under one label set is **0.031**.
-- So the label definition matters about five times more than the method.
-- The SDHD paper does not say how its labels were made, so its 0.776 is hard to interpret.
+Nothing about the detector changes from column to column, yet its F1 swings by up to 0.15. Under any
+single definition, the biggest gap between two detectors is 0.031. In other words, how you label the
+data moves the score about five times more than which detector you use. Since the SDHD paper doesn't
+say how its labels were made, it's hard to know what its 0.776 really means.
 
-**Label noise.** 86 of the 1,626 public labels (5.3%) are wrong. All are MBPP+ programs marked as
-failing only because the original sandbox timed out; all pass every test when re-run.
+## Finding 2: the static stage barely contributes here
 
-**Why base-only inflates F1.** 139 programs pass every base test but fail extended inputs. A
-few-assertion oracle calls them correct, and these are exactly the subtle errors detectors miss.
-
-## Finding 2: the static stage is nearly inert on this data
-
-| | Paper | Ours (pool) | Ours (gold) |
+| | Paper | Ours (all 1,626) | Ours (gold set) |
 |---|---|---|---|
-| Static-only F1 | 0.48 | **0.108** | 0.178 |
-| Ceiling of a *perfect* static analyser | — | 0.37 | 0.68 |
+| Static-only F1 | 0.48 | 0.108 | 0.178 |
+| Best possible for a perfect static analyser | — | 0.37 | 0.68 |
 
-- 547 of 708 hallucinations in the pool are logic errors, which no static rule can see. So 0.48 is
-  unreachable on this distribution.
-- Our analyser also catches only 17–19% of its own target types.
+Part of the gap is the data itself. 547 of the 708 hallucinations are logic errors: the code runs fine
+and just gives the wrong answer. No static rule can see that. Even a perfect static analyser would top
+out at an F1 of 0.37 on this data, so the paper's 0.48 simply isn't reachable here. The other part is
+our analyser: it catches only 17–19% of the types it's designed for, mostly because those errors
+depend on input values that only show up when the code runs.
 
-**Consequence:** almost all of SDHD's performance here comes from the dynamic stage, so its quality
-depends entirely on whether the tests are right.
+This matters for everything that follows. If the static stage contributes almost nothing, then
+SDHD's performance comes down to the dynamic stage, and that depends entirely on whether the tests
+are right.
 
-## Finding 3 (main): the LLM-written tests flag correct code
+## Finding 3: the LLM's tests flag correct code
 
-Held-out 400, qwen:
+This is the main result. On the 400 held-out programs, with qwen writing the tests:
 
-| System | Precision | Recall | F1 [95% CI] |
+| Approach | Precision | Recall | F1 [95% CI] |
 |---|---|---|---|
-| Paper's Algorithm 3 | **0.500** | 0.953 | 0.656 [0.60, 0.70] |
-| SDHD-C (ours, frozen before the run) | 0.812 | 0.655 | 0.725 [0.66, 0.78] |
-| Prompt examples only, no LLM | 0.936 | 0.596 | 0.729 [0.66, 0.78] |
+| Paper's Algorithm 3 | 0.500 | 0.953 | 0.656 [0.60, 0.70] |
+| SDHD-C (our rule, frozen beforehand) | 0.812 | 0.655 | 0.725 [0.66, 0.78] |
+| Just the examples in the prompt, no LLM | 0.936 | 0.596 | 0.729 [0.66, 0.78] |
 
-- Algorithm 3 flags **71% of correct programs**: 162 of 229.
-- SDHD-C beats the paper's rule (p ≈ 1e-9) but not the prompt-example baseline (p = 0.14).
+The paper's method catches almost every hallucination, but only because it flags almost everything.
+It flagged 162 of the 229 correct programs, 71% of them. Half of its alarms are false.
 
-### What SDHD-C is (our own rule)
+### What SDHD-C is
 
-The paper's rule flags a program if **any** LLM-generated test fails, including tests whose expected
-answer the LLM got wrong. SDHD-C ("C" for crash) changes only how far the LLM's tests are trusted.
-It flags a program if:
+SDHD-C is our rule. The original flags code if *any* LLM test fails, even when it's the test that's
+wrong. SDHD-C keeps everything else and only changes how far the LLM is trusted. It flags code when:
 
-1. the static analyser fires (unchanged from SDHD), **or**
-2. an example given in the task prompt fails (those answers come from the task author, so they are
-   trustworthy), **or**
-3. the program **crashes or hangs** on an input the LLM generated, and the LLM did not say that input
+1. the static analyser fires (same as before), or
+2. one of the examples in the task prompt fails (the task author wrote those, so they're reliable), or
+3. the code crashes or hangs on an input the LLM came up with, and the LLM didn't say that input
    should raise an error.
 
-The LLM's *expected values* are never used. A crash such as an `IndexError` is a bug whatever the
-right answer is, so the LLM's inputs stay useful even when its answers are wrong.
+It never uses the LLM's expected answers. A crash like an `IndexError` is a bug no matter what the
+right answer is, so the LLM's inputs are still useful even when its answers aren't.
 
-**How it was chosen fairly.** We scored 12 candidate rules on the 150-item gold set (e.g. "flag only
-if ≥ k tests fail", "flag only on crashes"), picked the best, and froze the choice in
-`results/study/oracle_robust_choice.json`. Only then did we score it on the 400 held-out samples.
+To keep this honest, we tried 12 candidate rules on the gold set, picked the best, wrote the choice
+to `results/study/oracle_robust_choice.json`, and only then looked at the held-out data.
 
-### Lower recall, but higher F1
+### Why lower recall still means a higher F1
 
-F1 balances precision and recall:
-
-- **The paper's rule** reaches recall 0.95 by flagging almost everything. Precision 0.50 means half
-  its alarms are on correct code.
-- **SDHD-C** misses more hallucinations (recall 0.66), but 81% of its alarms are right. The precision
-  gain outweighs the recall loss, so F1 rises from 0.656 to 0.725.
-- **In practice,** a detector that flags 7 of every 10 correct programs is not usable, however high
-  its recall.
+F1 balances precision against recall. The paper's rule gets recall 0.95 by flagging nearly
+everything, at precision 0.50. SDHD-C misses more hallucinations (recall 0.66), but 81% of its alarms
+are real. That trade is worth it, and F1 goes from 0.656 to 0.725. In practice, nobody would use a
+detector that raises an alarm on seven out of every ten correct programs, however good its recall.
 
 ### What "p ≈ 1e-9" means
 
-It is not a rule. It is the result of **McNemar's test**, which compares two detectors on the same
-samples. Only the samples where exactly one of them is right count:
+That's not a rule. It's the result of McNemar's test, which compares two detectors on the same
+programs by looking only at the cases where exactly one of them gets it right. SDHD-C was right and
+the paper's rule wrong on 143 programs; the reverse happened on 57. If the two were really equally
+good, a split that lopsided would turn up by chance about once in a billion times.
 
-| | Samples |
-|---|---|
-| SDHD-C right, paper's rule wrong | 143 |
-| Paper's rule right, SDHD-C wrong | 57 |
+The same test against the prompt examples alone gives 10 against 19 (p = 0.14), which isn't
+significant. So the honest takeaway is less "we built a better detector" and more "the LLM's expected
+answers are what hurt". Stop trusting them, and you're back to about as good as the examples already
+sitting in the prompt.
 
-If the two detectors were equally good, a 143 vs 57 split would occur by chance with probability
-about 0.000000001. So SDHD-C being better is not luck.
+### Doesn't a bigger model fix this?
 
-Against the prompt examples alone, the split is 10 vs 19 (p = 0.14), which is not significant. The
-real lesson is that the LLM's expected values hurt: once you stop trusting them, you are back to
-roughly the quality of the examples already in the prompt.
+We expected it to help more than it did:
 
-### Does a bigger model fix it? No.
-
-| Run | Test accuracy q | Correct programs flagged | False alarms with ≥ 1 wrong test |
+| Run | Tests that are correct | Correct programs flagged | False alarms with a wrong test |
 |---|---|---|---|
-| qwen-7b, gold | 0.60 | 80% (55/69) | 55/55 |
-| qwen-7b, held-out | 0.64 | 71% (162/229) | 162/162 |
-| gemini-flash-lite, gold | 0.76 | 74% (51/69) | 49/51 |
-| **gpt-oss-120b, held-out\*** | **0.83** | **68% (44/65)** | 44/44 |
+| qwen 7B, gold | 60% | 80% (55 of 69) | 55 of 55 |
+| qwen 7B, held-out | 64% | 71% (162 of 229) | 162 of 162 |
+| gemini flash-lite, gold | 76% | 74% (51 of 69) | 49 of 51 |
+| gpt-oss 120B, held-out* | 83% | 68% (44 of 65) | 44 of 44 |
 
-![False-alarm rate vs test accuracy](results/study/fa_vs_q.png)
+![False-alarm rate against test accuracy](results/study/fa_vs_q.png)
 
-- Test accuracy rises **23 points**, while false alarms fall only **12 points**.
-- **310 of 312** false alarms contain a test that the reference solution also fails.
-- **Why:** Algorithm 3 flags a program if *any* of about 12 tests fails, so every single test must
-  be right. If errors were independent, P(false alarm) = 1 − q¹². Observed rates sit below that
-  curve because wrong tests cluster on hard tasks, but they are still far too high.
-- \*gpt-oss covers 151 held-out samples: the run was stopped at Groq's daily token limit. They are
-  **not a random subset**: the run went through the list in benchmark order, so they are all 121
-  HumanEval+ held-out samples plus 30 MBPP+. Treat the gpt-oss result as mostly a HumanEval+
-  result. Paired
-  with qwen on the same 151, the F1 values are 0.774 vs 0.765 (paper rule) and 0.735 vs 0.738
-  (SDHD-C); no difference is significant.
+Going from the smallest model to the largest, the share of correct tests goes up by 23 points, but
+false alarms drop by only 12. Across all four runs, 310 of the 312 false alarms involve a test that
+the reference solution fails too.
 
-### Stronger models are wrong in a different way
+The reason is the decision rule. A program gets flagged if any one of roughly 12 tests fails, so all
+12 have to be right. If test errors were independent, the chance of a false alarm would be
+1 − q¹², which is still about 85% even when 83% of tests are correct. The real numbers come in a bit
+lower, because wrong tests tend to bunch up on the same hard tasks, but they're still far too high to
+be useful.
 
-Share of each model's wrong tests:
+\*One caveat on gpt-oss. We stopped it at 151 programs because of Groq's daily token limit, and since
+the run went through the list in order, those 151 are all 121 HumanEval+ held-out programs plus 30
+MBPP+ ones. That's not a random sample, so treat it as mostly a HumanEval+ result. Compared with qwen
+on exactly the same 151, the two models end up nearly level: F1 0.774 against 0.765 with the paper's
+rule, and 0.735 against 0.738 with SDHD-C. Neither difference is significant.
 
-| Cause | qwen gold | flash-lite gold | qwen held-out | gpt-oss held-out |
+### Stronger models get it wrong in a different way
+
+When we sorted the wrong tests by what went wrong, the models split clearly:
+
+| What went wrong | qwen, gold | flash-lite, gold | qwen, held-out | gpt-oss, held-out |
 |---|---|---|---|---|
 | Wrong expected value | 52% | 29% | 54% | 17% |
 | Wrong type | 13% | 5% | 11% | 10% |
-| **Expects an unspecified exception** | 9% | 35% | 14% | **53%** |
-| Input outside the specification | 10% | 22% | 9% | 15% |
+| Expects an exception the task never mentions | 9% | 35% | 14% | 53% |
+| Uses an input the task rules out | 10% | 22% | 9% | 15% |
 
-The small model miscomputes answers. The stronger models invent defensive behaviour, such as
-`ValueError` on empty input, that the task never asks for. Both kinds of test fail on correct code.
+The small model mostly gets the answer wrong. The bigger models mostly get the answer right but
+invent requirements, like raising a `ValueError` on an empty list when the task never asks for one.
+Either way, correct code fails the test. That points to a cheap fix we haven't tried yet: throw out
+any test that expects an exception the task description doesn't mention.
 
-## Finding 4: our improvement, runtime-evidence typing (SDHD-T)
+## Finding 4: a better way to name the hallucination (SDHD-T)
 
-### The task
+### The problem
 
-Detecting *that* code is hallucinated is one task. The paper also assigns *which kind* it is, from
-its 8-type taxonomy. In SDHD, every finding of the dynamic stage is typed as only one of two
-things: LDH (wrong output) or LFH (crash or hang). The other types, DCH, SAH, IH and PCH, can only
-come from the static stage, and on this data the static stage almost never fires (Finding 2). So
-SDHD rarely produces those types even when they are present.
+Saying *that* code is hallucinated is only half the job. The paper also names *which kind* it is. But
+in SDHD, the dynamic stage only ever produces two labels: LDH (wrong output) or LFH (crash or hang).
+Every other type has to come from the static stage, which, as Finding 2 shows, hardly ever fires
+here. So SDHD almost never names those other types, even when they're present.
 
-### Our change (SDHD-T)
+### What we changed
 
-SDHD-T keeps every yes/no decision of SDHD and changes only the type label. It reads it from the
-error the program actually raised when it ran:
+SDHD-T makes exactly the same yes/no decisions as SDHD. The only difference is that it reads the
+type off the error the program actually threw:
 
-| Runtime evidence | Assigned type |
+| What happened at runtime | Type assigned |
 |---|---|
-| `TypeError`, `AttributeError` | DCH, data compliance |
-| `IndexError`, `KeyError` | SAH, structure access |
-| Required function missing | IH, identity |
-| Missing import | ESH, external source |
-| Time or recursion limit hit | PCH, physical constraint |
-| Runs but returns a wrong value | LDH, logic deviation |
+| `TypeError` or `AttributeError` | DCH, data compliance |
+| `IndexError` or `KeyError` | SAH, structure access |
+| The required function is missing | IH, identity |
+| An import is missing | ESH, external source |
+| Time or recursion limit reached | PCH, physical constraint |
+| Runs but returns the wrong value | LDH, logic deviation |
 | Any other crash | LFH, logic breakdown |
 
-### How we prove it with numbers
+### How we know it works
 
-**Metric.** For each type we compute a one-vs-rest F1: how well the detector finds exactly that type
-among all samples. Macro-F1 is the plain average over the types, so rare types count as much as
-common ones.
+For each type we measured how well the detector finds that type among all the programs (a
+one-vs-rest F1), then averaged across types so rare ones count as much as common ones (macro-F1). To
+test whether the improvement is real, we resampled the same programs 2,000 times and recomputed the
+difference each time. If the 95% range of that difference stays above zero, the gain isn't luck.
 
-**Significance.** A paired bootstrap: 2,000 resamples of the same items, recomputing
-macro-F1(SDHD-T) − macro-F1(SDHD) each time. If the 95% interval of the difference excludes 0, the
-gain is real.
-
-**Gold set** (150 items, human labels):
+On the gold set (150 programs, labelled by hand):
 
 | Type | Paper (reported) | SDHD [visible] | SDHD-T [visible] | SDHD [Alg. 3] | SDHD-T [Alg. 3] |
 |---|---|---|---|---|---|
@@ -312,16 +321,14 @@ gain is real.
 | PCH | 0.608 | 0.000 | 0.000 | 0.000 | 0.667 |
 | LDH | 0.820 | 0.244 | 0.270 | 0.300 | 0.370 |
 | LFH | 0.366 | 0.082 | 0.417 | 0.105 | 0.417 |
-| **Macro (7 types)** | 0.608 | **0.132** | **0.491** | **0.144** | **0.646** |
+| **Average (7 types)** | 0.608 | **0.132** | **0.491** | **0.144** | **0.646** |
 
-| Comparison | Gain | 95% CI |
-|---|---|---|
-| SDHD → SDHD-T, visible tests | +0.359 | [+0.253, +0.462] |
-| SDHD → SDHD-T, LLM tests | +0.502 | [+0.384, +0.603] |
+That's a gain of +0.359 [+0.253, +0.462] with the prompt's examples and +0.502 [+0.384, +0.603]
+with the LLM's tests.
 
-**Held-out set** (400 unseen samples, automatic type labels):
+On the 400 held-out programs (types from the automatic labeller):
 
-| Type (support) | SDHD [visible] | SDHD-T [visible] | SDHD [Alg. 3] | SDHD-T [Alg. 3] |
+| Type (how many) | SDHD [visible] | SDHD-T [visible] | SDHD [Alg. 3] | SDHD-T [Alg. 3] |
 |---|---|---|---|---|
 | DCH (5) | 0.200 | 0.600 | 0.200 | 0.296 |
 | SAH (3) | 0.000 | 0.000 | 0.000 | 0.174 |
@@ -331,46 +338,44 @@ gain is real.
 | CBH (1) | 0.000 | 0.000 | 0.000 | 0.182 |
 | LDH (43) | 0.224 | 0.244 | 0.233 | 0.266 |
 | LFH (97) | 0.018 | 0.220 | 0.165 | 0.353 |
-| **Macro (8 types)** | **0.174** | **0.351** | **0.194** | **0.423** |
+| **Average (8 types)** | **0.174** | **0.351** | **0.194** | **0.423** |
 
-| Comparison | Gain | 95% CI |
-|---|---|---|
-| SDHD → SDHD-T, visible tests | +0.177 | [+0.104, +0.269] |
-| SDHD → SDHD-T, LLM tests | +0.229 | [+0.143, +0.337] |
+Here the gain is +0.177 [+0.104, +0.269] with the prompt's examples and +0.229 [+0.143, +0.337]
+with the LLM's tests.
 
-### What the numbers show
+### What this tells us
 
-- **The gain is significant everywhere.** None of the four confidence intervals comes near 0.
-- **It is largest where SDHD scores exactly 0.** DCH, SAH, IH and PCH can now be found at all; IH,
-  for example, goes from 0.154 to 0.857 on held-out data.
-- **With LLM tests, SDHD-T reaches 0.646 on gold, above the paper's reported 0.608.** This is the one
-  place where our system outperforms the paper's own number. LLM tests also make PCH detectable,
-  because their large inputs hit the time limit, which the prompt's examples never do.
-- **It costs nothing.** No extra LLM calls, and the yes/no detection decisions are identical.
+All four confidence ranges sit well above zero, so the improvement is real. Most of it comes from
+types where SDHD scored exactly zero: the identity type (IH), for instance, goes from 0.154 to 0.857
+on held-out data. With the LLM's tests, SDHD-T reaches 0.646 on the gold set, above the paper's own
+0.608. It's the one place we beat their number. The LLM's tests also make the resource type (PCH)
+detectable, because their large inputs hit the time limit, which the small prompt examples never do.
+And it's free: no extra LLM calls, and no change to any yes/no decision.
 
-### Caveats, stated in the paper too
+There are caveats, and the paper states them too. The gain shrinks from +0.50 on gold to +0.23 on
+held-out data, partly because two of the typing rules were adjusted after looking at the gold set, so
++0.23 is the number to quote. The held-out types come from an automatic labeller that also looks at
+exceptions, which flatters SDHD-T a little. And plain logic errors stay hard for everyone (around
+0.25–0.37), because a wrong answer doesn't come with an error message to read.
 
-- The gain is smaller on held-out data (+0.23) than on gold (+0.50). Two typing rules were corrected
-  after looking at gold disagreements, so the gold number is partly in-sample. **The held-out number
-  is the one to quote.**
-- The held-out type labels come from an automatic labeller that also reads exceptions, so they are
-  not fully independent of SDHD-T.
-- Logic errors (LDH) stay hard for every method (about 0.25–0.37): a wrong value carries no exception
-  to read.
+## What's still left
 
-## What is still open
+- **Author details in the paper.** These are placeholders in three lines at the top of
+  `paper/main.tex`.
+- **A second human annotator.** This would replace the LLM's blind pass on the gold set.
+- **The rest of the gpt-oss run.** It stopped at 151 of 400. Finishing it would cover MBPP+ properly
+  and tighten the confidence ranges.
+- **The Gemini SAC3 baseline.** It stopped at 35 of 150. It would complete the baseline table, but no
+  conclusion depends on it.
+- **A filter for invented requirements.** The idea is to drop generated tests that expect exceptions
+  or inputs the task never mentions. It's suggested in the paper's discussion but not built yet, and
+  it would be a cheap next experiment.
+- **The cross-file analyser.** It's built and unit-tested, but it needs a multi-file benchmark before
+  it can be evaluated.
 
-| Item | Status | Why it matters |
-|---|---|---|
-| Paper author details | Placeholders, set in three lines at the top of `paper/main.tex` | Needed before submission |
-| Leaked Google API key in git history | Must be rotated | The repository URL is in the paper, so the repo will be read by others |
-| Gemini SAC3 baseline | 35/150, dropped from the paper | Would complete the baseline table; no claim depends on it |
-| gpt-oss on the rest of the held-out set and on gold | 151/400, stopped | Would make the gpt-oss result cover MBPP+ and narrow the CIs |
-| Human second annotator | Not started | Replaces the AI annotator in the gold set |
-| Grounding filter for generated tests | Proposed in the paper's Discussion, not built | Drop tests whose expected exception or input class is not in the task text; a cheap next experiment |
-| Cross-file analyser | Implemented, 13 unit tests, **not evaluated** | EvalPlus is single-file; needs a multi-file benchmark |
+## Reproducing the numbers
 
-## Reproduce
+Everything above can be regenerated from the cached outputs without calling any LLM:
 
 ```
 python run_study.py report --llm-model qwen2.5-coder:7b
@@ -378,5 +383,3 @@ python oracle_robust.py
 python llm_test_validity.py --set heldout400
 python test_oracle_analysis.py
 ```
-
-All of these run offline from the cached outputs. None calls an LLM.
